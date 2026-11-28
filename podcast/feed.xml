@@ -6,7 +6,7 @@
     <title>抗老工程學</title>
     <link>https://onelift.org/podcast/</link>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 08 Nov 2026 10:00:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 10:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
     <description>矽谷工程師 Scott 用第一性原理和工程師的類比，把血糖、膽固醇、脂肪酸、纖維、肌力訓練、皮膚抗老這些長壽科學，一集一個主題講到你徹底聽懂。不灌雞湯、不賣補品，只給你能自己判斷的核心原理。內容改編自粉專「矽谷工程師的抗衰老實驗室」的深度長文。</description>
     <itunes:subtitle>用工程師的邏輯，拆解長壽科學</itunes:subtitle>
@@ -155,6 +155,26 @@
       <guid isPermaLink="false">wrinkle-ep2</guid>
       <pubDate>Mon, 10 Aug 2026 20:16:06 -0700</pubDate>
       <itunes:duration>00:30:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP14 脂肪三部曲（中）怎麼瘦：你最想瘦的地方，身體最捨不得動</title>
+      <description>脂肪三部曲中集（出貨）。用倉庫／銀行分行比喻把「身上的油怎麼被動用、運走、消失」講清楚：脂肪細胞是什麼（油滴、perilipin 保鏢；碳-14 定年顯示成人脂肪細胞數目大致固定，胖瘦是細胞變大變小）；怎麼被分解（腎上腺素→β 受體→PKA→三把剪刀 ATGL／HSL／MGL，胰島素是總煞車）；怎麼運走（甘油溶於水、游離脂肪酸搭白蛋白計程車，半衰期 2 到 4 分鐘）；為什麼進貨走脂蛋白、出貨走白蛋白（大宗 vs 零售的第一性原理）；身體怎麼決定先瘦哪裡（β 油門 vs α2 煞車、血流與性荷爾蒙的儲存地圖，內臟脂肪好減、皮下頑固）；局部減肥為什麼不可能（1971 網球選手研究）；別只盯熱量赤字的五個槓桿（胰島素、蛋白質、重訓保肌肉、對付飢餓少吃超加工、身體反擊的瘦素與代謝適應）；減掉的脂肪有 84% 其實是從肺呼出去的。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</description>
+      <itunes:summary>脂肪三部曲中集（出貨）。用倉庫／銀行分行比喻把「身上的油怎麼被動用、運走、消失」講清楚：脂肪細胞是什麼（油滴、perilipin 保鏢；碳-14 定年顯示成人脂肪細胞數目大致固定，胖瘦是細胞變大變小）；怎麼被分解（腎上腺素→β 受體→PKA→三把剪刀 ATGL／HSL／MGL，胰島素是總煞車）；怎麼運走（甘油溶於水、游離脂肪酸搭白蛋白計程車，半衰期 2 到 4 分鐘）；為什麼進貨走脂蛋白、出貨走白蛋白（大宗 vs 零售的第一性原理）；身體怎麼決定先瘦哪裡（β 油門 vs α2 煞車、血流與性荷爾蒙的儲存地圖，內臟脂肪好減、皮下頑固）；局部減肥為什麼不可能（1971 網球選手研究）；別只盯熱量赤字的五個槓桿（胰島素、蛋白質、重訓保肌肉、對付飢餓少吃超加工、身體反擊的瘦素與代謝適應）；減掉的脂肪有 84% 其實是從肺呼出去的。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</itunes:summary>
+      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/fat2_pod_ep14_v1.mp3" length="14583116" type="audio/mpeg"/>
+      <guid isPermaLink="false">fat2-ep14</guid>
+      <pubDate>Sun, 15 Nov 2026 10:00:00 -0800</pubDate>
+      <itunes:duration>00:18:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP15 脂肪三部曲（下）復胖：倉庫清空了，但它還記得你</title>
+      <description>脂肪三部曲完結篇（復胖）。從明尼蘇達飢餓實驗開場：餓到極瘦、復食後反而胖得比原本更多。復胖有多普遍（29 份研究追蹤五年，多數人只守住當初減去的 2 到 3 成）。身體把體重往回拉的四條路線：①瘦素訊號報得比實際更慘、減重一年後仍偏低；②偷偷節能，每天少燒 3 到 400 大卡、肌肉變省油；③肌肉缺口造成附帶增脂，脂肪先回、肌肉回得慢，溜溜球每一輪都肌肉變少、脂肪變多；④倉庫記憶，2024 年 Nature 研究發現脂肪細胞「記得」曾經胖過（小鼠表觀遺傳）。連 GLP-1 停藥都會回 2 到 3 成。用第一性原理談雙介入點模型、下限重兵把守、上限只是稻草人。破除迷思（減得快慢不決定會不會復胖），以及守住的人在做什麼（每天量體重當早期警報器最關鍵）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</description>
+      <itunes:summary>脂肪三部曲完結篇（復胖）。從明尼蘇達飢餓實驗開場：餓到極瘦、復食後反而胖得比原本更多。復胖有多普遍（29 份研究追蹤五年，多數人只守住當初減去的 2 到 3 成）。身體把體重往回拉的四條路線：①瘦素訊號報得比實際更慘、減重一年後仍偏低；②偷偷節能，每天少燒 3 到 400 大卡、肌肉變省油；③肌肉缺口造成附帶增脂，脂肪先回、肌肉回得慢，溜溜球每一輪都肌肉變少、脂肪變多；④倉庫記憶，2024 年 Nature 研究發現脂肪細胞「記得」曾經胖過（小鼠表觀遺傳）。連 GLP-1 停藥都會回 2 到 3 成。用第一性原理談雙介入點模型、下限重兵把守、上限只是稻草人。破除迷思（減得快慢不決定會不會復胖），以及守住的人在做什麼（每天量體重當早期警報器最關鍵）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</itunes:summary>
+      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/fat3_pod_ep15_v1.mp3" length="14066756" type="audio/mpeg"/>
+      <guid isPermaLink="false">fat3-ep15</guid>
+      <pubDate>Sun, 22 Nov 2026 10:00:00 -0800</pubDate>
+      <itunes:duration>00:18:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
