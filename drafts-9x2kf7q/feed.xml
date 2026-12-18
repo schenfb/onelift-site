@@ -6,7 +6,7 @@
     <title>抗老工程學（草稿試聽）</title>
     <link>https://onelift.org/drafts-9x2kf7q/</link>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
     <description>私人草稿——上架前先在這裡試聽，確認 OK 再搬到正式節目。</description>
     <itunes:subtitle>上架前的私人試聽</itunes:subtitle>
@@ -185,6 +185,16 @@
       <guid isPermaLink="false">draft-alcohol-ep16-d1</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:16:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【草稿】EP17 蛋白質（上）身體能存糖、能存油，就是存不了它</title>
+      <description>蛋白質四部曲第一部。從「兔肉飢餓」講起:只吃無脂肪的瘦肉越吃越虛弱,因為身體能存糖存油、就是存不了蛋白質,多的只能當場處理掉、速度有上限。建材不是燃料(20胺基酸9必需、每天拆建300g&gt;吃進來)。一塊肉的旅程(胃酸→胰臟剪刀沒開鋒/急性胰臟炎、乳清快vs酪蛋白慢、煮熟91%生51%)。腸肝先拿走一半(20g只55%進血、進血只1/5進肌肉)。高蛋白餐三件事:胰島素+升糖素一起升(狗實驗3vs35、肝臟-α細胞軸)、沒有倉庫→氨→尿素→腎排、腎過濾率升。氮的帳本(正氮/負氮平衡、葡萄糖丙胺酸循環、空腹22h六成糖質新生)。回收系統(蛋白酶體/泛素2004諾貝爾+自噬/PINK1 Parkin帕金森)。斷食讓肌肉變好嗎(只調拆沒調蓋、要練)。腎加班(過濾率+30%、2g不比1g高)。最耗能也最飽(TEF 20-30%、GLP-1)。蛋白質槓桿(吃不夠一直吃、FGF21、15%→10%多吃12%)。改編自粉專長文。試聽重點:機制會不會太密、數字清不清楚。</description>
+      <itunes:summary>蛋白質四部曲第一部。從「兔肉飢餓」講起:只吃無脂肪的瘦肉越吃越虛弱,因為身體能存糖存油、就是存不了蛋白質,多的只能當場處理掉、速度有上限。建材不是燃料(20胺基酸9必需、每天拆建300g&gt;吃進來)。一塊肉的旅程(胃酸→胰臟剪刀沒開鋒/急性胰臟炎、乳清快vs酪蛋白慢、煮熟91%生51%)。腸肝先拿走一半(20g只55%進血、進血只1/5進肌肉)。高蛋白餐三件事:胰島素+升糖素一起升(狗實驗3vs35、肝臟-α細胞軸)、沒有倉庫→氨→尿素→腎排、腎過濾率升。氮的帳本(正氮/負氮平衡、葡萄糖丙胺酸循環、空腹22h六成糖質新生)。回收系統(蛋白酶體/泛素2004諾貝爾+自噬/PINK1 Parkin帕金森)。斷食讓肌肉變好嗎(只調拆沒調蓋、要練)。腎加班(過濾率+30%、2g不比1g高)。最耗能也最飽(TEF 20-30%、GLP-1)。蛋白質槓桿(吃不夠一直吃、FGF21、15%→10%多吃12%)。改編自粉專長文。試聽重點:機制會不會太密、數字清不清楚。</itunes:summary>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/protein1_pod_ep17_d1.mp3" length="10891700" type="audio/mpeg"/>
+      <guid isPermaLink="false">draft-protein1-ep17-d1</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 -0800</pubDate>
+      <itunes:duration>00:14:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
