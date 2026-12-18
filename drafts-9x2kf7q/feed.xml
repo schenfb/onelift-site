@@ -6,7 +6,7 @@
     <title>抗老工程學（草稿試聽）</title>
     <link>https://onelift.org/drafts-9x2kf7q/</link>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 12 Nov 2026 12:00:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
     <description>私人草稿——上架前先在這裡試聽，確認 OK 再搬到正式節目。</description>
     <itunes:subtitle>上架前的私人試聽</itunes:subtitle>
@@ -175,6 +175,16 @@
       <guid isPermaLink="false">draft-wrinkle-ep2</guid>
       <pubDate>Mon, 10 Aug 2026 14:26:12 -0700</pubDate>
       <itunes:duration>00:29:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【草稿】EP16 酒精：臉紅不是血液循環好，是毒卡在半路</title>
+      <description>酒精專題。從一杯酒下肚講起：肝臟兩站產線(ADH→乙醛→ALDH2→醋酸)，中間的乙醛是第一級致癌物；台灣近半人 rs671/ALDH2*2 第二站壞、全球比例最高，臉紅就是乙醛堆積的警報。乙醛打斷 DNA(2018 Nature 小鼠)；臉紅照喝食道癌勝算比21、菸酒加乘近190倍；練酒量練掉的是警報不是毒。不臉紅也有帳(百萬女性研究每天一單位乳癌+12%)。小酌護心是假象(病人戒酒者效應、中國50萬孟德爾隨機化U形消失)；紅酒白藜蘆醇劑量差幾百倍。睡眠(上半夜換下半夜)、大腦海馬迴、心房顫動、啤酒肚、痛風(啤酒+49%)、練完喝酒肌肉合成-24%。解酒藥無效。能喝多少:臉紅者不喝、不臉紅者每週&lt;10單位、本來不喝別為健康開喝。改編自粉專長文(42篇文獻)。試聽重點:節奏會不會太密、數字清不清楚。</description>
+      <itunes:summary>酒精專題。從一杯酒下肚講起：肝臟兩站產線(ADH→乙醛→ALDH2→醋酸)，中間的乙醛是第一級致癌物；台灣近半人 rs671/ALDH2*2 第二站壞、全球比例最高，臉紅就是乙醛堆積的警報。乙醛打斷 DNA(2018 Nature 小鼠)；臉紅照喝食道癌勝算比21、菸酒加乘近190倍；練酒量練掉的是警報不是毒。不臉紅也有帳(百萬女性研究每天一單位乳癌+12%)。小酌護心是假象(病人戒酒者效應、中國50萬孟德爾隨機化U形消失)；紅酒白藜蘆醇劑量差幾百倍。睡眠(上半夜換下半夜)、大腦海馬迴、心房顫動、啤酒肚、痛風(啤酒+49%)、練完喝酒肌肉合成-24%。解酒藥無效。能喝多少:臉紅者不喝、不臉紅者每週&lt;10單位、本來不喝別為健康開喝。改編自粉專長文(42篇文獻)。試聽重點:節奏會不會太密、數字清不清楚。</itunes:summary>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/alcohol_pod_ep16_d1.mp3" length="12640652" type="audio/mpeg"/>
+      <guid isPermaLink="false">draft-alcohol-ep16-d1</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 -0800</pubDate>
+      <itunes:duration>00:16:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
