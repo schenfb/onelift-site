@@ -4,7 +4,7 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>抗老工程學</title>
-    <link>https://onelift.org/podcast/</link>
+    <link>https://schenfb.github.io/onelift-site/podcast/</link>
     <language>zh-Hant</language>
     <lastBuildDate>Sun, 22 Nov 2026 10:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
@@ -14,7 +14,7 @@
     <itunes:author>Scott</itunes:author>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://onelift.org/podcast/cover-v2.jpg"/>
+    <itunes:image href="https://schenfb.github.io/onelift-site/podcast/cover-v2.jpg"/>
     <itunes:owner>
       <itunes:name>Scott</itunes:name>
       <itunes:email>cy.scott.chen@gmail.com</itunes:email>
@@ -23,15 +23,15 @@
       <itunes:category text="Medicine"/>
     </itunes:category>
     <image>
-      <url>https://onelift.org/podcast/cover-v2.jpg</url>
+      <url>https://schenfb.github.io/onelift-site/podcast/cover-v2.jpg</url>
       <title>抗老工程學</title>
-      <link>https://onelift.org/podcast/</link>
+      <link>https://schenfb.github.io/onelift-site/podcast/</link>
     </image>
     <item>
       <title>EP13 脂肪三部曲（上）怎麼胖：你中午吃的那口油，晚餐前就在你身上了</title>
       <description>脂肪三部曲上集（進貨）。用倉庫比喻把「你吃的油、飯、肉各自怎麼變成身上的肥」講清楚：燃料有排隊順序（酒精＞蛋白質／醣＞脂肪，存量邏輯）；膳食脂肪走淋巴、繞過肝臟、最省力地直接進脂肪倉庫（乳糜微粒、ApoB-48、LPL），食物熱效應只有 0 到 3%；醣先補肝醣、被優先燒掉、讓油入庫，果糖例外（直接在肝臟造油、堆內臟脂肪）；蛋白質幾乎不變油但多的熱量一樣讓油進倉；胰島素是總調度，高油＋高醣最易胖。重點：倉庫滿了會溢出成異位脂肪（脂肪肝／內臟／肌肉），亞洲人外瘦內胖、個人脂肪閾值；吃太油的代價（殘餘顆粒帶 ApoB、非空腹三酸甘油酯、胰臟炎、生酮的但書）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</description>
       <itunes:summary>脂肪三部曲上集（進貨）。用倉庫比喻把「你吃的油、飯、肉各自怎麼變成身上的肥」講清楚：燃料有排隊順序（酒精＞蛋白質／醣＞脂肪，存量邏輯）；膳食脂肪走淋巴、繞過肝臟、最省力地直接進脂肪倉庫（乳糜微粒、ApoB-48、LPL），食物熱效應只有 0 到 3%；醣先補肝醣、被優先燒掉、讓油入庫，果糖例外（直接在肝臟造油、堆內臟脂肪）；蛋白質幾乎不變油但多的熱量一樣讓油進倉；胰島素是總調度，高油＋高醣最易胖。重點：倉庫滿了會溢出成異位脂肪（脂肪肝／內臟／肌肉），亞洲人外瘦內胖、個人脂肪閾值；吃太油的代價（殘餘顆粒帶 ApoB、非空腹三酸甘油酯、胰臟炎、生酮的但書）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/fat1_pod_ep13_v1.mp3" length="15205052" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/fat1_pod_ep13_v1.mp3" length="15205052" type="audio/mpeg"/>
       <guid isPermaLink="false">fat1-ep13</guid>
       <pubDate>Sun, 08 Nov 2026 10:00:00 -0800</pubDate>
       <itunes:duration>00:19:43</itunes:duration>
@@ -41,7 +41,7 @@
       <title>EP12 膽固醇（下）完結篇：到底怎麼管理？HDL、纖維、飽和脂肪、statin 與我的 N=1</title>
       <description>膽固醇系列三集之三·完結篇（怎麼辦）。上集進了犯罪現場、看 ApoB 顆粒怎麼毀血管；這集全部講怎麼管理。先談 HDL：數值不等於功能，藥廠花幾十億拉高 HDL 數字的藥幾乎全失敗，天然偏高是好訊號但不是越高越好。再談三個把 LDL 拉下來的攔截點：膳食纖維在腸道綁走膽汁酸、逼肝臟消耗膽固醇、多長 LDL 受體（黏性纖維證據硬、發酵型纖維養菌為主）；飽和脂肪會下調 LDL 受體、讓 LDL 上升——關鍵是『換成什麼』，換成橄欖油堅果那類不飽和脂肪才降、換成精製碳水化合物是白換，每個人敏感度也不同；statin 是逼肝臟多長 LDL 受體（跟 PCSK9 抑制劑殊途同歸），副作用（肌肉痠痛的 nocebo 效應、極罕見的橫紋肌溶解、CoQ10、血糖）可監測、大部分可逆，再加 ezetimibe 雙管齊下。也破除『statin 都是藥廠陰謀』（專利早過期、一顆幾塊錢）。最後是 Scott 的 N=1 血管管理報告（LDL-C 22、ApoB&lt;40、睪固酮同齡前 1%、CAC 0、帶 9p21 風險基因與已知斑塊）與一句話：你修不好一個沒量過的東西，先去驗一次 ApoB。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實，並過語者與 ASR 對稿 QA。一般衛教資訊，非醫療建議；用藥請遵醫囑。</description>
       <itunes:summary>膽固醇系列三集之三·完結篇（怎麼辦）。上集進了犯罪現場、看 ApoB 顆粒怎麼毀血管；這集全部講怎麼管理。先談 HDL：數值不等於功能，藥廠花幾十億拉高 HDL 數字的藥幾乎全失敗，天然偏高是好訊號但不是越高越好。再談三個把 LDL 拉下來的攔截點：膳食纖維在腸道綁走膽汁酸、逼肝臟消耗膽固醇、多長 LDL 受體（黏性纖維證據硬、發酵型纖維養菌為主）；飽和脂肪會下調 LDL 受體、讓 LDL 上升——關鍵是『換成什麼』，換成橄欖油堅果那類不飽和脂肪才降、換成精製碳水化合物是白換，每個人敏感度也不同；statin 是逼肝臟多長 LDL 受體（跟 PCSK9 抑制劑殊途同歸），副作用（肌肉痠痛的 nocebo 效應、極罕見的橫紋肌溶解、CoQ10、血糖）可監測、大部分可逆，再加 ezetimibe 雙管齊下。也破除『statin 都是藥廠陰謀』（專利早過期、一顆幾塊錢）。最後是 Scott 的 N=1 血管管理報告（LDL-C 22、ApoB&lt;40、睪固酮同齡前 1%、CAC 0、帶 9p21 風險基因與已知斑塊）與一句話：你修不好一個沒量過的東西，先去驗一次 ApoB。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實，並過語者與 ASR 對稿 QA。一般衛教資訊，非醫療建議；用藥請遵醫囑。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/chol3_pod_ep12_v2.mp3" length="13271876" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/chol3_pod_ep12_v2.mp3" length="13271876" type="audio/mpeg"/>
       <guid isPermaLink="false">chol3-ep12</guid>
       <pubDate>Wed, 28 Oct 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:17:09</itunes:duration>
@@ -51,7 +51,7 @@
       <title>EP11 膽固醇（中）犯罪現場：ApoB 顆粒怎麼一步步毀掉血管</title>
       <description>膽固醇系列三集之二·中集(犯罪現場篇),接上集。上集幫膽固醇這個分子平反、也講了把 LDL 降到很低其實是安全的;這集直接進犯罪現場,一步步拆給你看動脈粥狀硬化到底怎麼發生。先搞懂血液的『物流系統』:膽固醇在水裡溶解度極低,要靠脂蛋白這種『貨櫃』運輸;每一顆會闖禍的脂蛋白表面都焊著一個 ApoB-100,像卡車的車牌——所以量 ApoB,等於在數你血裡有幾台卡車。真正滲進血管壁、被滯留、引爆斑塊的顆粒,數量上絕大多數就是 LDL。接著是血管壁裡的五步死亡機制:滲透→滯留(response-to-retention,ApoB 蛋白親自黏住血管壁)→氧化→免疫細胞吞噬變泡沫細胞→斑塊與血栓。然後講全身效應(動脈硬化是血管病,不只心臟——中風、腎病、周邊動脈、血管性失智,甚至『不舉』其實是血管在求救)、為什麼演化沒把這個 bug 修掉(晚發疾病的天擇壓力弱)、以及為什麼多數野生動物比較少見。核心公式:帶 ApoB 的顆粒濃度 × 暴露時間。怎麼管理(HDL、纖維、statin、Scott 的 N=1)留到下集(完結篇)。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審、再加一輪 ApoB/LDL 框架專審與文獻核實(Ez-PAVE 等),並過語者與 ASR 對稿 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</description>
       <itunes:summary>膽固醇系列三集之二·中集(犯罪現場篇),接上集。上集幫膽固醇這個分子平反、也講了把 LDL 降到很低其實是安全的;這集直接進犯罪現場,一步步拆給你看動脈粥狀硬化到底怎麼發生。先搞懂血液的『物流系統』:膽固醇在水裡溶解度極低,要靠脂蛋白這種『貨櫃』運輸;每一顆會闖禍的脂蛋白表面都焊著一個 ApoB-100,像卡車的車牌——所以量 ApoB,等於在數你血裡有幾台卡車。真正滲進血管壁、被滯留、引爆斑塊的顆粒,數量上絕大多數就是 LDL。接著是血管壁裡的五步死亡機制:滲透→滯留(response-to-retention,ApoB 蛋白親自黏住血管壁)→氧化→免疫細胞吞噬變泡沫細胞→斑塊與血栓。然後講全身效應(動脈硬化是血管病,不只心臟——中風、腎病、周邊動脈、血管性失智,甚至『不舉』其實是血管在求救)、為什麼演化沒把這個 bug 修掉(晚發疾病的天擇壓力弱)、以及為什麼多數野生動物比較少見。核心公式:帶 ApoB 的顆粒濃度 × 暴露時間。怎麼管理(HDL、纖維、statin、Scott 的 N=1)留到下集(完結篇)。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審、再加一輪 ApoB/LDL 框架專審與文獻核實(Ez-PAVE 等),並過語者與 ASR 對稿 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/chol2_pod_ep11_v2.mp3" length="18083780" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/chol2_pod_ep11_v2.mp3" length="18083780" type="audio/mpeg"/>
       <guid isPermaLink="false">chol2-ep11</guid>
       <pubDate>Fri, 16 Oct 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:23:35</itunes:duration>
@@ -61,7 +61,7 @@
       <title>EP10 膽固醇（上）平反篇：你全身都在造它，低 LDL 真會出事？</title>
       <description>膽固醇系列三集之一·上集(平反篇)。你是不是也以為膽固醇就是毒素、是心血管的萬惡之源,最好從身體裡清得一乾二淨?這集先幫這個分子平反:膽固醇其實是每一顆細胞都離不開的必需品——是細胞膜的鋼筋、是荷爾蒙與膽汁酸的原料;而且你身上大部分的膽固醇是自己合成的,不是吃進來的,肝臟還有一套精密的負回饋在自動調度。接著逐條破解一個流傳很廣、卻把很多人嚇到不敢吃藥的迷思——「把 LDL 降到很低很危險」:大腦主要靠自己合成膽固醇、不吃血液裡的 LDL;睪固酮主要在性腺就地取材;所謂「LDL 太低會失智、降睪固酮、增加出血性中風」,在現有的大型試驗與人體生化機制裡,大多站不住腳(先天 PCSK9 突變、LDL 一輩子很低的人,活得好好的)。注意:這集只談膽固醇的生理與「低 LDL 安不安全」;真正會闖禍的 ApoB 顆粒怎麼毀血管、以及到底怎麼管理,是中集(犯罪現場)跟下集(怎麼辦)的事。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者與 ASR 對稿 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</description>
       <itunes:summary>膽固醇系列三集之一·上集(平反篇)。你是不是也以為膽固醇就是毒素、是心血管的萬惡之源,最好從身體裡清得一乾二淨?這集先幫這個分子平反:膽固醇其實是每一顆細胞都離不開的必需品——是細胞膜的鋼筋、是荷爾蒙與膽汁酸的原料;而且你身上大部分的膽固醇是自己合成的,不是吃進來的,肝臟還有一套精密的負回饋在自動調度。接著逐條破解一個流傳很廣、卻把很多人嚇到不敢吃藥的迷思——「把 LDL 降到很低很危險」:大腦主要靠自己合成膽固醇、不吃血液裡的 LDL;睪固酮主要在性腺就地取材;所謂「LDL 太低會失智、降睪固酮、增加出血性中風」,在現有的大型試驗與人體生化機制裡,大多站不住腳(先天 PCSK9 突變、LDL 一輩子很低的人,活得好好的)。注意:這集只談膽固醇的生理與「低 LDL 安不安全」;真正會闖禍的 ApoB 顆粒怎麼毀血管、以及到底怎麼管理,是中集(犯罪現場)跟下集(怎麼辦)的事。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者與 ASR 對稿 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/chol1_pod_ep10_v2.mp3" length="20117684" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/chol1_pod_ep10_v2.mp3" length="20117684" type="audio/mpeg"/>
       <guid isPermaLink="false">chol1-ep10</guid>
       <pubDate>Sat, 10 Oct 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:26:17</itunes:duration>
@@ -71,7 +71,7 @@
       <title>EP9 尿酸飆破 9.3！是隱形殺手還是代罪羔羊？</title>
       <description>作者尿酸曾飆到 9.3。這集跟著「一個尿酸分子」走一趟:它怎麼從普林、從果糖生出來(果糖是一腳沒煞車的油門)、人類為什麼在演化上把 uricase 這個酶弄壞、讓血尿酸比狗高上好幾倍(它其實也是人體最主要的抗氧化劑之一);6.8 這條溶解度紅線決定它會不會結晶;為什麼絕大多數的高尿酸其實是『排不掉』而不是『產太多』(URAT1、SLC2A9、ABCG2 這些基因型決定你天生排得快還是慢);作者自己的尿酸結石故事(以及為什麼結石看的是尿液酸鹼、不只是血尿酸);痛風風暴怎麼被 NLRP3 發炎體引爆、為什麼多數高尿酸的人終生不發作。最後把靶看對:《Drop Acid》那類書哪裡說對了、哪裡把你嚇過頭——孟德爾隨機化、CKD-FIX、PERL、SURE-PD3 幾個大型試驗,降的升的都試過,硬終點全沒動,所以尿酸多半是『跟著壞事一起出現的警示燈』,不是兇手本人。也回應了粉專留言區的真實問題:同樣是痛風、allopurinol 無效為什麼改『排尿酸藥』就好(生成型 vs 排泄型分型)、甜水果會不會誘發、SGLT2 抑制劑為什麼順帶降尿酸、為什麼減重最有效、長期吃降尿酸藥到底傷不傷腎肝。內容改編自粉專「矽谷工程師的抗衰老實驗室」史上流量最高的長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者一致性 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</description>
       <itunes:summary>作者尿酸曾飆到 9.3。這集跟著「一個尿酸分子」走一趟:它怎麼從普林、從果糖生出來(果糖是一腳沒煞車的油門)、人類為什麼在演化上把 uricase 這個酶弄壞、讓血尿酸比狗高上好幾倍(它其實也是人體最主要的抗氧化劑之一);6.8 這條溶解度紅線決定它會不會結晶;為什麼絕大多數的高尿酸其實是『排不掉』而不是『產太多』(URAT1、SLC2A9、ABCG2 這些基因型決定你天生排得快還是慢);作者自己的尿酸結石故事(以及為什麼結石看的是尿液酸鹼、不只是血尿酸);痛風風暴怎麼被 NLRP3 發炎體引爆、為什麼多數高尿酸的人終生不發作。最後把靶看對:《Drop Acid》那類書哪裡說對了、哪裡把你嚇過頭——孟德爾隨機化、CKD-FIX、PERL、SURE-PD3 幾個大型試驗,降的升的都試過,硬終點全沒動,所以尿酸多半是『跟著壞事一起出現的警示燈』,不是兇手本人。也回應了粉專留言區的真實問題:同樣是痛風、allopurinol 無效為什麼改『排尿酸藥』就好(生成型 vs 排泄型分型)、甜水果會不會誘發、SGLT2 抑制劑為什麼順帶降尿酸、為什麼減重最有效、長期吃降尿酸藥到底傷不傷腎肝。內容改編自粉專「矽谷工程師的抗衰老實驗室」史上流量最高的長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者一致性 QA。一般衛教資訊,非醫療建議;用藥請遵醫囑。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/uricacid_pod_ep9_v2.mp3" length="23311844" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/uricacid_pod_ep9_v2.mp3" length="23311844" type="audio/mpeg"/>
       <guid isPermaLink="false">uricacid-ep9</guid>
       <pubDate>Thu, 01 Oct 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:30:39</itunes:duration>
@@ -81,7 +81,7 @@
       <title>EP8 你吃的益生菌都變成大便了？發酵食物 vs 益生菌膠囊</title>
       <description>腸道菌下集(實作篇)，接 EP7。你花錢買的益生菌膠囊，對健康人來說，大多幾天就被排掉了——像一批拿觀光簽證的過客。這集講清楚為什麼:你的原生菌群早就把腸道的生態位佔滿了(殖民化抵抗)，外來菌很難住下來，所以對健康人日常補充，腸道多樣性和結構往往沒有可測量的改變。那什麼才有用?這集比較「發酵食物 vs 益生菌膠囊」的關鍵差別(發酵食物帶的是一整個生態系＋代謝產物，不是單一菌株)，講 Stanford 的 Wastyk 2021 Cell 隨機試驗(高發酵食物組菌相多樣性上升、發炎指標下降)，並給你一個務實的優先級:纖維 &gt; 發酵食物 &gt; 益生菌膠囊——膠囊留給吃抗生素或特定臨床情況再用就好。也談到真正能重建菌相的 FMT 定位。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex＋muse＋Grok 三審放軟(FDA 優格是有限證據非療效認證、發酵食物臨床效益多為小型初步研究、克數改估算)，並過語者一致性 QA。一般衛教資訊，非醫療建議。　▍想開始練?我做的免費 App「Soliday」:一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>腸道菌下集(實作篇)，接 EP7。你花錢買的益生菌膠囊，對健康人來說，大多幾天就被排掉了——像一批拿觀光簽證的過客。這集講清楚為什麼:你的原生菌群早就把腸道的生態位佔滿了(殖民化抵抗)，外來菌很難住下來，所以對健康人日常補充，腸道多樣性和結構往往沒有可測量的改變。那什麼才有用?這集比較「發酵食物 vs 益生菌膠囊」的關鍵差別(發酵食物帶的是一整個生態系＋代謝產物，不是單一菌株)，講 Stanford 的 Wastyk 2021 Cell 隨機試驗(高發酵食物組菌相多樣性上升、發炎指標下降)，並給你一個務實的優先級:纖維 &gt; 發酵食物 &gt; 益生菌膠囊——膠囊留給吃抗生素或特定臨床情況再用就好。也談到真正能重建菌相的 FMT 定位。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex＋muse＋Grok 三審放軟(FDA 優格是有限證據非療效認證、發酵食物臨床效益多為小型初步研究、克數改估算)，並過語者一致性 QA。一般衛教資訊，非醫療建議。　▍想開始練?我做的免費 App「Soliday」:一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/gut_pod_ep8_v1.mp3" length="24507380" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/gut_pod_ep8_v1.mp3" length="24507380" type="audio/mpeg"/>
       <guid isPermaLink="false">gut-ep8</guid>
       <pubDate>Tue, 22 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:31:50</itunes:duration>
@@ -91,7 +91,7 @@
       <title>EP7 你的腸道是一間外包公司：你身上最大的代謝工程</title>
       <description>腸道菌上集(原理篇)。這集用工程師的比喻,把「腸道菌到底是什麼、幫你做什麼」一次講清楚。核心觀念:你的身體其實把大量代謝工作「外包」給腸道菌——人類基因組只有約 2 萬個蛋白質編碼基因,但你腸道菌加起來有約 330 萬個微生物基因,是你的 150 倍,所以它常被稱為你的「第二基因組」。你以為你在吃纖維,其實你是在餵這群菌,它們發酵後產出短鏈脂肪酸(尤其丁酸)回頭餵養你的腸道細胞、調節免疫——某種意義上,你吸收的是細菌的代謝產物。這集也講:為什麼菌相「多樣性」是健康指標、結腸裡的交叉餵養接力、腸腦軸,以及工業化低纖維飲食可能造成的跨世代菌種流失(動物實驗);最後釐清「纖維 vs 益生元」到底差在哪。這集只講原理,「所以我到底該吃什麼、益生菌膠囊有沒有用」留到下集 EP8。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者一致性 QA。一般衛教資訊,非醫療建議。　▍想開始練?我做的免費 App「Soliday」:一天一個動作,App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>腸道菌上集(原理篇)。這集用工程師的比喻,把「腸道菌到底是什麼、幫你做什麼」一次講清楚。核心觀念:你的身體其實把大量代謝工作「外包」給腸道菌——人類基因組只有約 2 萬個蛋白質編碼基因,但你腸道菌加起來有約 330 萬個微生物基因,是你的 150 倍,所以它常被稱為你的「第二基因組」。你以為你在吃纖維,其實你是在餵這群菌,它們發酵後產出短鏈脂肪酸(尤其丁酸)回頭餵養你的腸道細胞、調節免疫——某種意義上,你吸收的是細菌的代謝產物。這集也講:為什麼菌相「多樣性」是健康指標、結腸裡的交叉餵養接力、腸腦軸,以及工業化低纖維飲食可能造成的跨世代菌種流失(動物實驗);最後釐清「纖維 vs 益生元」到底差在哪。這集只講原理,「所以我到底該吃什麼、益生菌膠囊有沒有用」留到下集 EP8。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文,科學經 Codex＋muse＋Grok 三審放軟、並過語者一致性 QA。一般衛教資訊,非醫療建議。　▍想開始練?我做的免費 App「Soliday」:一天一個動作,App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/gutbasics_pod_ep7_v1.mp3" length="19272452" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/gutbasics_pod_ep7_v1.mp3" length="19272452" type="audio/mpeg"/>
       <guid isPermaLink="false">gut-ep7</guid>
       <pubDate>Wed, 16 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:25:43</itunes:duration>
@@ -101,7 +101,7 @@
       <title>EP6 肌酸會傷腎嗎？一個被驗血報告冤枉的補充劑</title>
       <description>補充劑系列第一集。肌酸大概是市面上被研究最多、卻最常被冤枉的補充劑。這集從最根本講起：肌酸到底是什麼、吃進去怎麼在肌肉裡變成磷酸肌酸、又怎麼在你出力的頭幾秒鐘當「快充電池」供能；為什麼它對力量、肌肉量、甚至(證據還在累積的)大腦與抗疲勞都有幫助，證據等級各到哪。然後正面對決那個讓一堆人不敢吃的迷思——「肌酸會傷腎」：驗血報告上的肌酸酐(creatinine)升高，其實是肌酸代謝的正常產物變多，不等於腎功能變差；真正該怎麼看 eGFR、哪些人才需要謹慎，一次講清楚。Scott 也分享自己吃了十年的親身經歷，最後給你最省事的執行版：每天 3 到 5 克單水合物(monohydrate)就好，不必衝擊期、不必挑貴的、什麼時候吃都行。運動段自然帶到 Scott 自己做的免費 App「Soliday」(利益揭露，非業配)。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex 審稿放軟、並過語者一致性 QA。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>補充劑系列第一集。肌酸大概是市面上被研究最多、卻最常被冤枉的補充劑。這集從最根本講起：肌酸到底是什麼、吃進去怎麼在肌肉裡變成磷酸肌酸、又怎麼在你出力的頭幾秒鐘當「快充電池」供能；為什麼它對力量、肌肉量、甚至(證據還在累積的)大腦與抗疲勞都有幫助，證據等級各到哪。然後正面對決那個讓一堆人不敢吃的迷思——「肌酸會傷腎」：驗血報告上的肌酸酐(creatinine)升高，其實是肌酸代謝的正常產物變多，不等於腎功能變差；真正該怎麼看 eGFR、哪些人才需要謹慎，一次講清楚。Scott 也分享自己吃了十年的親身經歷，最後給你最省事的執行版：每天 3 到 5 克單水合物(monohydrate)就好，不必衝擊期、不必挑貴的、什麼時候吃都行。運動段自然帶到 Scott 自己做的免費 App「Soliday」(利益揭露，非業配)。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex 審稿放軟、並過語者一致性 QA。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/creatine_pod_ep6_v2.mp3" length="22136996" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/creatine_pod_ep6_v2.mp3" length="22136996" type="audio/mpeg"/>
       <guid isPermaLink="false">creatine-ep6</guid>
       <pubDate>Wed, 09 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:28:58</itunes:duration>
@@ -111,7 +111,7 @@
       <title>EP5 抗性澱粉 RS3：煮完放冰箱，澱粉就變纖維</title>
       <description>糖系列外傳。你以為纖維都吃到腸子了？其實大部分在大腸前段就被細菌吃光，最容易出問題的遠端結腸長期挨餓。有一種東西撐得到那裡——抗性澱粉第三型（RS3）：把澱粉煮熟、放涼冷藏，直鏈澱粉回凝成消化酶切不動的結晶，一路發酵到大腸遠端、產丁酸，餵飽你腸子最餓的那一段。這集把 RS 四型、大腸地理學、直鏈vs支鏈、糊化→回凝→再加熱的機制、丁酸的角色，用工程師的比喻講清楚，再給你 Scott 真的天天在做的兩招懶人實踐：①高直鏈澱粉的墨西哥黑豆，壓力鍋煮一批冰起來每天吃；②綠豆湯加甘胺酸，壓力鍋一杯綠豆六杯水不用泡、冰隔天、裝碗加一匙甘胺酸。核心哲學：別把簡單的東西搞複雜，能天天做才是真的有用。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex＋Grok 雙審放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>糖系列外傳。你以為纖維都吃到腸子了？其實大部分在大腸前段就被細菌吃光，最容易出問題的遠端結腸長期挨餓。有一種東西撐得到那裡——抗性澱粉第三型（RS3）：把澱粉煮熟、放涼冷藏，直鏈澱粉回凝成消化酶切不動的結晶，一路發酵到大腸遠端、產丁酸，餵飽你腸子最餓的那一段。這集把 RS 四型、大腸地理學、直鏈vs支鏈、糊化→回凝→再加熱的機制、丁酸的角色，用工程師的比喻講清楚，再給你 Scott 真的天天在做的兩招懶人實踐：①高直鏈澱粉的墨西哥黑豆，壓力鍋煮一批冰起來每天吃；②綠豆湯加甘胺酸，壓力鍋一杯綠豆六杯水不用泡、冰隔天、裝碗加一匙甘胺酸。核心哲學：別把簡單的東西搞複雜，能天天做才是真的有用。內容改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 Codex＋Grok 雙審放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/rs3_pod_ep5_v2.mp3" length="16789916" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/rs3_pod_ep5_v2.mp3" length="16789916" type="audio/mpeg"/>
       <guid isPermaLink="false">rs3-ep5</guid>
       <pubDate>Wed, 02 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:22:00</itunes:duration>
@@ -121,7 +121,7 @@
       <title>EP4 血糖的治水工程：不必把糖戒到零，也能逆轉</title>
       <description>糖的科學系列第四篇，也是行動篇。前三集講糖怎麼進身體、怎麼撞壞膠原蛋白、胰島素阻抗這台飛輪怎麼失控；這一集講「怎麼辦」。核心觀念：血糖跟膽固醇不一樣，不必越低越好、不必把糖戒到零，你要的是「管理水位」而不是「清空水庫」。Scott 跟 Emma 用治水工程的比喻，把血糖管理拆成四個槓桿加一個休息鍵：①降流速（進食順序、別吃裸體碳水、纖維、食物形態、GI/GL 的兩大限制）②飯後散步打開 GLUT4 後門③重量訓練把肌肉這座水庫蓋大④有氧主動排水⑤限時進食／斷食讓胰島素工頭定期下班，再加最根本的「清淤泥」——減掉肝臟與內臟的異位脂肪（DiRECT 試驗、個人脂肪閾值）。也談果糖為什麼不上血糖機卻默默養出脂肪肝、水果 vs 果汁、該加驗哪些指標（空腹胰島素、HOMA-IR、TG/HDL、CGM），以及珍奶七步喝法。內容改編自粉專「矽谷工程師的抗衰老實驗室」深度長文，科學經 Codex＋Grok 雙重審稿放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>糖的科學系列第四篇，也是行動篇。前三集講糖怎麼進身體、怎麼撞壞膠原蛋白、胰島素阻抗這台飛輪怎麼失控；這一集講「怎麼辦」。核心觀念：血糖跟膽固醇不一樣，不必越低越好、不必把糖戒到零，你要的是「管理水位」而不是「清空水庫」。Scott 跟 Emma 用治水工程的比喻，把血糖管理拆成四個槓桿加一個休息鍵：①降流速（進食順序、別吃裸體碳水、纖維、食物形態、GI/GL 的兩大限制）②飯後散步打開 GLUT4 後門③重量訓練把肌肉這座水庫蓋大④有氧主動排水⑤限時進食／斷食讓胰島素工頭定期下班，再加最根本的「清淤泥」——減掉肝臟與內臟的異位脂肪（DiRECT 試驗、個人脂肪閾值）。也談果糖為什麼不上血糖機卻默默養出脂肪肝、水果 vs 果汁、該加驗哪些指標（空腹胰島素、HOMA-IR、TG/HDL、CGM），以及珍奶七步喝法。內容改編自粉專「矽谷工程師的抗衰老實驗室」深度長文，科學經 Codex＋Grok 雙重審稿放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/sugar4_pod_ep4_v3.mp3" length="27882380" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/sugar4_pod_ep4_v3.mp3" length="27882380" type="audio/mpeg"/>
       <guid isPermaLink="false">sugar-ep4</guid>
       <pubDate>Fri, 28 Aug 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:36:26</itunes:duration>
@@ -131,7 +131,7 @@
       <title>EP3 胰島素阻抗：自我加速的能量飛輪</title>
       <description>糖的科學系列第三篇，主角從「糖」換成「胰島素」。前兩集講糖怎麼進細胞、糖怎麼撞壞膠原蛋白；這一集講真正的能量總指揮——胰島素——失控之後，整個系統怎麼一起出事。Scott 跟 Emma 用工程師的比喻拆給你聽：胰島素其實是「儲存模式總開關」；胰島素阻抗不是單一指標紅字，是一台會自我加速的正回饋飛輪，有四個可怕特性（互相加重、長期隱形、越晚越難、瘦不保證安全）；為什麼體檢全綠、血糖正常，飛輪可能已經轉了好幾年（HOMA-IR 才看得到）；它下游牽動脂肪肝、高血壓、部分癌症、視網膜、多囊與痘痘，甚至跟阿茲海默的關聯（「第三型糖尿病」假說）。最後講怎麼踩煞車：減脂、練肌肉、把血糖曲線壓平。內容改編自粉專「矽谷工程師的抗衰老實驗室」深度長文，科學經雙重審稿放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>糖的科學系列第三篇，主角從「糖」換成「胰島素」。前兩集講糖怎麼進細胞、糖怎麼撞壞膠原蛋白；這一集講真正的能量總指揮——胰島素——失控之後，整個系統怎麼一起出事。Scott 跟 Emma 用工程師的比喻拆給你聽：胰島素其實是「儲存模式總開關」；胰島素阻抗不是單一指標紅字，是一台會自我加速的正回饋飛輪，有四個可怕特性（互相加重、長期隱形、越晚越難、瘦不保證安全）；為什麼體檢全綠、血糖正常，飛輪可能已經轉了好幾年（HOMA-IR 才看得到）；它下游牽動脂肪肝、高血壓、部分癌症、視網膜、多囊與痘痘，甚至跟阿茲海默的關聯（「第三型糖尿病」假說）。最後講怎麼踩煞車：減脂、練肌肉、把血糖曲線壓平。內容改編自粉專「矽谷工程師的抗衰老實驗室」深度長文，科學經雙重審稿放軟。一般衛教資訊，非醫療建議。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/insulin_pod_ep3_v2.mp3" length="20864132" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/insulin_pod_ep3_v2.mp3" length="20864132" type="audio/mpeg"/>
       <guid isPermaLink="false">insulin-ep3</guid>
       <pubDate>Mon, 17 Aug 2026 10:30:00 -0700</pubDate>
       <itunes:duration>00:27:18</itunes:duration>
@@ -141,7 +141,7 @@
       <title>EP1 糖的科學：葡萄糖分子在你身體裡的完整旅程</title>
       <description>你身邊有沒有那種「戒糖教」的朋友？這集我們不灌雞湯，直接從第一性原理出發，像 debug 程式碼一樣，把葡萄糖和果糖的底層差異、糖進身體之後怎麼跑、為什麼吃糖會變胖、為什麼會升壞膽固醇、脂肪肝是怎麼來的，一條一條講清楚。聽完你以後看任何飲食法，大腦裡都會有一個超清晰的骨架。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>你身邊有沒有那種「戒糖教」的朋友？這集我們不灌雞湯，直接從第一性原理出發，像 debug 程式碼一樣，把葡萄糖和果糖的底層差異、糖進身體之後怎麼跑、為什麼吃糖會變胖、為什麼會升壞膽固醇、脂肪肝是怎麼來的，一條一條講清楚。聽完你以後看任何飲食法，大腦裡都會有一個超清晰的骨架。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://onelift.org/podcast/episodes/sugar_pod_ep1_v6.mp3" length="33726380" type="audio/mpeg"/>
+      <enclosure url="https://schenfb.github.io/onelift-site/podcast/episodes/sugar_pod_ep1_v6.mp3" length="33726380" type="audio/mpeg"/>
       <guid isPermaLink="false">sugar_pod_ep1.mp3</guid>
       <pubDate>Fri, 07 Aug 2026 17:53:58 -0700</pubDate>
       <itunes:duration>00:40:08</itunes:duration>
@@ -151,7 +151,7 @@
       <title>EP2 你臉上的皺紋：過去十年的血糖帳單</title>
       <description>你臉上的皺紋、血管硬化、糖尿病腎病、視網膜病變——其實是同一個化學反應（糖化／AGE）在不同器官演的劇本。這集用工程師的邏輯，把血糖怎麼一步一步把你的膠原蛋白焊死講清楚。不灌雞湯、不賣補品，只給你能自己判斷的核心原理。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</description>
       <itunes:summary>你臉上的皺紋、血管硬化、糖尿病腎病、視網膜病變——其實是同一個化學反應（糖化／AGE）在不同器官演的劇本。這集用工程師的邏輯，把血糖怎麼一步一步把你的膠原蛋白焊死講清楚。不灌雞湯、不賣補品，只給你能自己判斷的核心原理。　▍想開始練？我做的免費 App「Soliday」：一天一個動作，App Store / Google Play 搜 Soliday。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/wrinkle_pod_ep2_v2.mp3" length="22895156" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/wrinkle_pod_ep2_v2.mp3" length="22895156" type="audio/mpeg"/>
       <guid isPermaLink="false">wrinkle-ep2</guid>
       <pubDate>Mon, 10 Aug 2026 20:16:06 -0700</pubDate>
       <itunes:duration>00:30:15</itunes:duration>
@@ -161,7 +161,7 @@
       <title>EP14 脂肪三部曲（中）怎麼瘦：你最想瘦的地方，身體最捨不得動</title>
       <description>脂肪三部曲中集（出貨）。用倉庫／銀行分行比喻把「身上的油怎麼被動用、運走、消失」講清楚：脂肪細胞是什麼（油滴、perilipin 保鏢；碳-14 定年顯示成人脂肪細胞數目大致固定，胖瘦是細胞變大變小）；怎麼被分解（腎上腺素→β 受體→PKA→三把剪刀 ATGL／HSL／MGL，胰島素是總煞車）；怎麼運走（甘油溶於水、游離脂肪酸搭白蛋白計程車，半衰期 2 到 4 分鐘）；為什麼進貨走脂蛋白、出貨走白蛋白（大宗 vs 零售的第一性原理）；身體怎麼決定先瘦哪裡（β 油門 vs α2 煞車、血流與性荷爾蒙的儲存地圖，內臟脂肪好減、皮下頑固）；局部減肥為什麼不可能（1971 網球選手研究）；別只盯熱量赤字的五個槓桿（胰島素、蛋白質、重訓保肌肉、對付飢餓少吃超加工、身體反擊的瘦素與代謝適應）；減掉的脂肪有 84% 其實是從肺呼出去的。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</description>
       <itunes:summary>脂肪三部曲中集（出貨）。用倉庫／銀行分行比喻把「身上的油怎麼被動用、運走、消失」講清楚：脂肪細胞是什麼（油滴、perilipin 保鏢；碳-14 定年顯示成人脂肪細胞數目大致固定，胖瘦是細胞變大變小）；怎麼被分解（腎上腺素→β 受體→PKA→三把剪刀 ATGL／HSL／MGL，胰島素是總煞車）；怎麼運走（甘油溶於水、游離脂肪酸搭白蛋白計程車，半衰期 2 到 4 分鐘）；為什麼進貨走脂蛋白、出貨走白蛋白（大宗 vs 零售的第一性原理）；身體怎麼決定先瘦哪裡（β 油門 vs α2 煞車、血流與性荷爾蒙的儲存地圖，內臟脂肪好減、皮下頑固）；局部減肥為什麼不可能（1971 網球選手研究）；別只盯熱量赤字的五個槓桿（胰島素、蛋白質、重訓保肌肉、對付飢餓少吃超加工、身體反擊的瘦素與代謝適應）；減掉的脂肪有 84% 其實是從肺呼出去的。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/fat2_pod_ep14_v1.mp3" length="14583116" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/fat2_pod_ep14_v1.mp3" length="14583116" type="audio/mpeg"/>
       <guid isPermaLink="false">fat2-ep14</guid>
       <pubDate>Sun, 15 Nov 2026 10:00:00 -0800</pubDate>
       <itunes:duration>00:18:56</itunes:duration>
@@ -171,7 +171,7 @@
       <title>EP15 脂肪三部曲（下）復胖：倉庫清空了，但它還記得你</title>
       <description>脂肪三部曲完結篇（復胖）。從明尼蘇達飢餓實驗開場：餓到極瘦、復食後反而胖得比原本更多。復胖有多普遍（29 份研究追蹤五年，多數人只守住當初減去的 2 到 3 成）。身體把體重往回拉的四條路線：①瘦素訊號報得比實際更慘、減重一年後仍偏低；②偷偷節能，每天少燒 3 到 400 大卡、肌肉變省油；③肌肉缺口造成附帶增脂，脂肪先回、肌肉回得慢，溜溜球每一輪都肌肉變少、脂肪變多；④倉庫記憶，2024 年 Nature 研究發現脂肪細胞「記得」曾經胖過（小鼠表觀遺傳）。連 GLP-1 停藥都會回 2 到 3 成。用第一性原理談雙介入點模型、下限重兵把守、上限只是稻草人。破除迷思（減得快慢不決定會不會復胖），以及守住的人在做什麼（每天量體重當早期警報器最關鍵）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</description>
       <itunes:summary>脂肪三部曲完結篇（復胖）。從明尼蘇達飢餓實驗開場：餓到極瘦、復食後反而胖得比原本更多。復胖有多普遍（29 份研究追蹤五年，多數人只守住當初減去的 2 到 3 成）。身體把體重往回拉的四條路線：①瘦素訊號報得比實際更慘、減重一年後仍偏低；②偷偷節能，每天少燒 3 到 400 大卡、肌肉變省油；③肌肉缺口造成附帶增脂，脂肪先回、肌肉回得慢，溜溜球每一輪都肌肉變少、脂肪變多；④倉庫記憶，2024 年 Nature 研究發現脂肪細胞「記得」曾經胖過（小鼠表觀遺傳）。連 GLP-1 停藥都會回 2 到 3 成。用第一性原理談雙介入點模型、下限重兵把守、上限只是稻草人。破除迷思（減得快慢不決定會不會復胖），以及守住的人在做什麼（每天量體重當早期警報器最關鍵）。改編自粉專「矽谷工程師的抗衰老實驗室」長文，科學經 codex＋muse 審與文獻核實。一般衛教資訊，非醫療建議。</itunes:summary>
-      <enclosure url="https://op3.dev/e/onelift.org/podcast/episodes/fat3_pod_ep15_v1.mp3" length="14066756" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/schenfb.github.io/onelift-site/podcast/episodes/fat3_pod_ep15_v1.mp3" length="14066756" type="audio/mpeg"/>
       <guid isPermaLink="false">fat3-ep15</guid>
       <pubDate>Sun, 22 Nov 2026 10:00:00 -0800</pubDate>
       <itunes:duration>00:18:28</itunes:duration>
