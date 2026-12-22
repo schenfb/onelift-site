@@ -4,9 +4,9 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>抗老工程學（草稿試聽）</title>
-    <link>https://schenfb.github.io/onelift-site/drafts-9x2kf7q/</link>
+    <link>https://onelift.org/drafts-9x2kf7q/</link>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 12:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
     <description>私人草稿——上架前先在這裡試聽，確認 OK 再搬到正式節目。</description>
     <itunes:subtitle>上架前的私人試聽</itunes:subtitle>
@@ -14,7 +14,7 @@
     <itunes:author>Scott</itunes:author>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/cover.jpg"/>
+    <itunes:image href="https://onelift.org/drafts-9x2kf7q/cover.jpg"/>
     <itunes:owner>
       <itunes:name>Scott</itunes:name>
       <itunes:email>cy.scott.chen@gmail.com</itunes:email>
@@ -23,15 +23,15 @@
       <itunes:category text="Medicine"/>
     </itunes:category>
     <image>
-      <url>https://schenfb.github.io/onelift-site/drafts-9x2kf7q/cover.jpg</url>
+      <url>https://onelift.org/drafts-9x2kf7q/cover.jpg</url>
       <title>抗老工程學（草稿試聽）</title>
-      <link>https://schenfb.github.io/onelift-site/drafts-9x2kf7q/</link>
+      <link>https://onelift.org/drafts-9x2kf7q/</link>
     </image>
     <item>
       <title>【草稿】EP15 脂肪三部曲（下）復胖：倉庫清空了，但它還記得你</title>
       <description>脂肪三部曲完結篇（復胖）。明尼蘇達飢餓實驗開場(餓到瘦、復食後反而胖更多)。復胖有多普遍(29研究五年只守2-3成、5人1個守住)。四條把體重往回拉的路線:①瘦素報得比實際慘、一年後仍低；②偷偷節能(每天少燒3-400大卡、肌肉變省油)；③肌肉缺口→附帶增脂(脂肪先回肌肉慢、溜溜球每輪肌肉少脂肪多)；④倉庫記憶(2024 Nature 脂肪細胞記得胖過、小鼠表觀遺傳)。連 GLP-1 停藥都回2/3。第一性原理:雙介入點模型、下限重兵上限稻草人。破迷思(快慢不決定復胖)、守住的人在做什麼(量體重最關鍵、早期警報器)。Scott 為什麼乾脆不減肥(內臟脂肪140公克&lt;99%男性、機型不可混比)。科學經 codex+muse 審。已過完整音檔 QA 0 旗標;量體重的『量』、長肌肉的『長』、分行的『行』都語境正音。</description>
       <itunes:summary>脂肪三部曲完結篇（復胖）。明尼蘇達飢餓實驗開場(餓到瘦、復食後反而胖更多)。復胖有多普遍(29研究五年只守2-3成、5人1個守住)。四條把體重往回拉的路線:①瘦素報得比實際慘、一年後仍低；②偷偷節能(每天少燒3-400大卡、肌肉變省油)；③肌肉缺口→附帶增脂(脂肪先回肌肉慢、溜溜球每輪肌肉少脂肪多)；④倉庫記憶(2024 Nature 脂肪細胞記得胖過、小鼠表觀遺傳)。連 GLP-1 停藥都回2/3。第一性原理:雙介入點模型、下限重兵上限稻草人。破迷思(快慢不決定復胖)、守住的人在做什麼(量體重最關鍵、早期警報器)。Scott 為什麼乾脆不減肥(內臟脂肪140公克&lt;99%男性、機型不可混比)。科學經 codex+muse 審。已過完整音檔 QA 0 旗標;量體重的『量』、長肌肉的『長』、分行的『行』都語境正音。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/fat3_pod_ep15_d1.mp3" length="14066756" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/fat3_pod_ep15_d1.mp3" length="14066756" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-fat3-ep15-d1</guid>
       <pubDate>Thu, 12 Nov 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:18:28</itunes:duration>
@@ -41,7 +41,7 @@
       <title>【草稿】EP14 脂肪三部曲（中）怎麼瘦：你最想瘦的地方，身體最捨不得動</title>
       <description>脂肪三部曲第二集（出貨）。倉庫/銀行分行比喻：脂肪細胞是什麼(油滴/perilipin保鏢/碳-14定年→成人細胞數固定、胖瘦是變大變小)、怎麼被分解(腎上腺素→β受體→PKA→三把剪刀ATGL/HSL/MGL;胰島素是總煞車)、怎麼運走(甘油溶水、游離脂肪酸搭白蛋白計程車、半衰期2-4分)、為什麼進貨走脂蛋白出貨走白蛋白(大宗vs零售的第一性原理)、身體怎麼決定先瘦哪裡(β油門vs α2煞車+血流+性荷爾蒙儲存地圖;內臟脂肪好減、皮下頑固;Scott DEXA)、局部減肥為什麼不可能(網球選手1971)、別只講熱量赤字的五個槓桿(胰島素/蛋白質/保肌肉重訓/對付飢餓超加工/身體反擊瘦素代謝適應)、減掉的脂肪84%從肺呼出去。科學經 codex+muse 審。已過完整音檔 QA 0 旗標;破音字『長/行(銀行分行)』已語境正音。試聽重點:科學順不順、有沒有太硬。</description>
       <itunes:summary>脂肪三部曲第二集（出貨）。倉庫/銀行分行比喻：脂肪細胞是什麼(油滴/perilipin保鏢/碳-14定年→成人細胞數固定、胖瘦是變大變小)、怎麼被分解(腎上腺素→β受體→PKA→三把剪刀ATGL/HSL/MGL;胰島素是總煞車)、怎麼運走(甘油溶水、游離脂肪酸搭白蛋白計程車、半衰期2-4分)、為什麼進貨走脂蛋白出貨走白蛋白(大宗vs零售的第一性原理)、身體怎麼決定先瘦哪裡(β油門vs α2煞車+血流+性荷爾蒙儲存地圖;內臟脂肪好減、皮下頑固;Scott DEXA)、局部減肥為什麼不可能(網球選手1971)、別只講熱量赤字的五個槓桿(胰島素/蛋白質/保肌肉重訓/對付飢餓超加工/身體反擊瘦素代謝適應)、減掉的脂肪84%從肺呼出去。科學經 codex+muse 審。已過完整音檔 QA 0 旗標;破音字『長/行(銀行分行)』已語境正音。試聽重點:科學順不順、有沒有太硬。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/fat2_pod_ep14_d1.mp3" length="14583116" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/fat2_pod_ep14_d1.mp3" length="14583116" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-fat2-ep14-d1</guid>
       <pubDate>Sun, 08 Nov 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:18:56</itunes:duration>
@@ -51,7 +51,7 @@
       <title>【草稿·d3】EP13 脂肪三部曲（上）怎麼胖：你中午吃的那口油，晚餐前就在你身上了</title>
       <description>脂肪三部曲第一集（進貨）。用倉庫比喻貫穿：油、飯、肉各走哪條路變成你身上的肥。燃料有排隊順序（酒精&gt;蛋白質/醣&gt;脂肪，存量邏輯）；油走淋巴、繞過肝臟、最省力地進脂肪倉庫（乳糜微粒 ApoB-48、LPL）；醣先補肝醣、被優先燒掉、讓油入庫，果糖是例外（直接在肝臟造油、堆內臟脂肪）；蛋白質幾乎不變油但多的熱量一樣讓油進倉；胰島素是總調度。重點：倉庫滿了會溢出來（脂肪肝/內臟/肌肉=異位脂肪）、增生vs肥大、個人脂肪閾值、亞洲人外瘦內胖；吃太油的代價（殘餘顆粒帶 ApoB、非空腹三酸甘油酯、胰臟炎、生酮的但書）。科學經 codex+muse 兩審修（TG 單位、魚vs ApoB、果糖劑量脈絡等）。已過完整音檔 QA 0 旗標。試聽重點：卡進(ㄑㄧㄚˇ)這類破音、科學會不會太硬、倉庫比喻順不順。</description>
       <itunes:summary>脂肪三部曲第一集（進貨）。用倉庫比喻貫穿：油、飯、肉各走哪條路變成你身上的肥。燃料有排隊順序（酒精&gt;蛋白質/醣&gt;脂肪，存量邏輯）；油走淋巴、繞過肝臟、最省力地進脂肪倉庫（乳糜微粒 ApoB-48、LPL）；醣先補肝醣、被優先燒掉、讓油入庫，果糖是例外（直接在肝臟造油、堆內臟脂肪）；蛋白質幾乎不變油但多的熱量一樣讓油進倉；胰島素是總調度。重點：倉庫滿了會溢出來（脂肪肝/內臟/肌肉=異位脂肪）、增生vs肥大、個人脂肪閾值、亞洲人外瘦內胖；吃太油的代價（殘餘顆粒帶 ApoB、非空腹三酸甘油酯、胰臟炎、生酮的但書）。科學經 codex+muse 兩審修（TG 單位、魚vs ApoB、果糖劑量脈絡等）。已過完整音檔 QA 0 旗標。試聽重點：卡進(ㄑㄧㄚˇ)這類破音、科學會不會太硬、倉庫比喻順不順。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/fat1_pod_ep13_d3.mp3" length="15205052" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/fat1_pod_ep13_d3.mp3" length="15205052" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-fat1-ep13-d1</guid>
       <pubDate>Mon, 02 Nov 2026 12:00:00 -0700</pubDate>
       <itunes:duration>00:19:43</itunes:duration>
@@ -61,7 +61,7 @@
       <title>【草稿】EP12 膽固醇（下）完結篇（d3：多長正音）：HDL、纖維、statin，一個工程師把 LDL 壓到 22 的血管管理報告</title>
       <description>膽固醇系列完結篇（怎麼辦）。HDL 回收端（數值≠功能、CETP 全失敗、不是越高越好）；纖維綁架膽汁酸逼肝臟抓回 LDL（黏性 vs 發酵型分級）；運動/減重真實幅度；【新增】飽和脂肪怎麼下調 LDL 受體、換成不飽和脂肪 vs 精製碳水、高敏感者；statin 機制＋副作用（nocebo/橫紋肌溶解/CoQ10/血糖）＋ezetimibe 雙管齊下；破除藥廠陰謀論；我的 N=1（LDL 22、ApoB&lt;40、睪固酮前1%、9p21+斑塊）與「先去驗一次 ApoB」。科學經 codex+muse 審。已過完整音檔 QA 0 旗標。試聽重點：飽和脂肪那段順不順、科學會不會太硬。</description>
       <itunes:summary>膽固醇系列完結篇（怎麼辦）。HDL 回收端（數值≠功能、CETP 全失敗、不是越高越好）；纖維綁架膽汁酸逼肝臟抓回 LDL（黏性 vs 發酵型分級）；運動/減重真實幅度；【新增】飽和脂肪怎麼下調 LDL 受體、換成不飽和脂肪 vs 精製碳水、高敏感者；statin 機制＋副作用（nocebo/橫紋肌溶解/CoQ10/血糖）＋ezetimibe 雙管齊下；破除藥廠陰謀論；我的 N=1（LDL 22、ApoB&lt;40、睪固酮前1%、9p21+斑塊）與「先去驗一次 ApoB」。科學經 codex+muse 審。已過完整音檔 QA 0 旗標。試聽重點：飽和脂肪那段順不順、科學會不會太硬。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/chol3_pod_ep12_d3.mp3" length="13271876" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/chol3_pod_ep12_d3.mp3" length="13271876" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-chol3-ep12-d1</guid>
       <pubDate>Sun, 25 Oct 2026 12:00:00 -0700</pubDate>
       <itunes:duration>00:17:09</itunes:duration>
@@ -71,7 +71,7 @@
       <title>【草稿】EP11 膽固醇（中）犯罪現場：ApoB 顆粒怎麼一步步毀掉血管</title>
       <description>膽固醇系列中集(犯罪現場篇),接上集。上集幫膽固醇平反、講了低 LDL 其實安全;這集講真正的兇手:LDL/ApoB 這套物流系統到底是什麼、ApoB 顆粒怎麼滲進血管壁滯留、引爆動脈粥狀硬化(response-to-retention)、全身效應(不只心臟)、人類統計斷面、演化漏洞、其他動物會不會塞血管。怎麼管理(HDL/纖維/statin/N=1)留到下集。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(含 pyin)+ASR 對稿 gate。試聽,重點聽犯罪現場那段機制清不清楚、有沒有數字太硬。</description>
       <itunes:summary>膽固醇系列中集(犯罪現場篇),接上集。上集幫膽固醇平反、講了低 LDL 其實安全;這集講真正的兇手:LDL/ApoB 這套物流系統到底是什麼、ApoB 顆粒怎麼滲進血管壁滯留、引爆動脈粥狀硬化(response-to-retention)、全身效應(不只心臟)、人類統計斷面、演化漏洞、其他動物會不會塞血管。怎麼管理(HDL/纖維/statin/N=1)留到下集。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(含 pyin)+ASR 對稿 gate。試聽,重點聽犯罪現場那段機制清不清楚、有沒有數字太硬。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/chol2_pod_ep11_d6.mp3" length="18152132" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/chol2_pod_ep11_d6.mp3" length="18152132" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-chol2-ep11-d1</guid>
       <pubDate>Sat, 10 Oct 2026 11:00:00 -0700</pubDate>
       <itunes:duration>00:23:39</itunes:duration>
@@ -81,7 +81,7 @@
       <title>【草稿】EP10 膽固醇（上）平反篇：你全身都在造它，低 LDL 真會出事？</title>
       <description>膽固醇系列上集(三集之一·平反篇)。膽固醇是什麼、為什麼每顆細胞都在造它、肝臟怎麼調度、以及「LDL 太低很危險」的迷思逐條破解(失智/睪固酮/出血中風)。真兇 ApoB 與怎麼管留到中下集。科學經 Codex+muse+Grok 三審放軟。已過 ASR 對稿 gate。試聽,重點聽有沒有念錯/garble、以及節奏。</description>
       <itunes:summary>膽固醇系列上集(三集之一·平反篇)。膽固醇是什麼、為什麼每顆細胞都在造它、肝臟怎麼調度、以及「LDL 太低很危險」的迷思逐條破解(失智/睪固酮/出血中風)。真兇 ApoB 與怎麼管留到中下集。科學經 Codex+muse+Grok 三審放軟。已過 ASR 對稿 gate。試聽,重點聽有沒有念錯/garble、以及節奏。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/chol1_pod_ep10_d4.mp3" length="19915052" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/chol1_pod_ep10_d4.mp3" length="19915052" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-chol1-ep10-25</guid>
       <pubDate>Fri, 09 Oct 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:26:13</itunes:duration>
@@ -91,7 +91,7 @@
       <title>【草稿】EP9 尿酸飆破 9.3！是隱形殺手還是代罪羔羊？</title>
       <description>尿酸集(粉專史上流量最高那篇改的)。跟著一個尿酸分子走一趟:它怎麼從普林/果糖生出來、人類為什麼把 uricase 弄壞讓尿酸比狗高十倍、6.8 這條溶解度紅線、為什麼多數高尿酸是『排不掉』不是『產太多』(SLC2A9/ABCG2 基因型)、作者的尿酸結石故事、痛風風暴(NLRP3)、以及《Drop Acid》那本書哪裡對哪裡嚇過頭(孟德爾隨機化/CKD-FIX/PERL/SURE-PD3 硬終點全沒動)。有回應留言區真實問題:allopurinol 無效改排尿酸藥(分型)、甜水果、SGLT2 降尿酸、減重最有效、長期吃藥傷不傷腎肝。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(含 pyin 局部飄音守門)。試聽,重點聽分型那段(生成型 vs 排泄型)清不清楚、有沒有數字太硬。</description>
       <itunes:summary>尿酸集(粉專史上流量最高那篇改的)。跟著一個尿酸分子走一趟:它怎麼從普林/果糖生出來、人類為什麼把 uricase 弄壞讓尿酸比狗高十倍、6.8 這條溶解度紅線、為什麼多數高尿酸是『排不掉』不是『產太多』(SLC2A9/ABCG2 基因型)、作者的尿酸結石故事、痛風風暴(NLRP3)、以及《Drop Acid》那本書哪裡對哪裡嚇過頭(孟德爾隨機化/CKD-FIX/PERL/SURE-PD3 硬終點全沒動)。有回應留言區真實問題:allopurinol 無效改排尿酸藥(分型)、甜水果、SGLT2 降尿酸、減重最有效、長期吃藥傷不傷腎肝。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(含 pyin 局部飄音守門)。試聽,重點聽分型那段(生成型 vs 排泄型)清不清楚、有沒有數字太硬。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/uricacid_pod_ep9_d2.mp3" length="23388860" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/uricacid_pod_ep9_d2.mp3" length="23388860" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-uricacid-ep9-d1</guid>
       <pubDate>Sun, 27 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:30:40</itunes:duration>
@@ -101,7 +101,7 @@
       <title>【草稿】EP7（上）你的腸道是一間外包公司：你身上最大的代謝工程</title>
       <description>腸道菌上集(What/基礎)。用工程師比喻講清楚腸道菌到底是什麼、幫你做什麼:你的腸道像一間把代謝工作外包出去的公司;人類 2 萬個基因 + 腸道菌 330 萬個基因＝「第二基因組」;你吸收的其實是細菌的代謝產物(短鏈脂肪酸/丁酸);多樣性為什麼重要、交叉餵養接力、腸腦軸、工業化飲食造成的跨世代菌種流失;最後釐清纖維 vs 益生元的定義。這集只講原理,實際怎麼吃留到下集(EP8)。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(男女雙向)。試聽,重點聽外包公司比喻好不好懂、有沒有哪個數字太硬。</description>
       <itunes:summary>腸道菌上集(What/基礎)。用工程師比喻講清楚腸道菌到底是什麼、幫你做什麼:你的腸道像一間把代謝工作外包出去的公司;人類 2 萬個基因 + 腸道菌 330 萬個基因＝「第二基因組」;你吸收的其實是細菌的代謝產物(短鏈脂肪酸/丁酸);多樣性為什麼重要、交叉餵養接力、腸腦軸、工業化飲食造成的跨世代菌種流失;最後釐清纖維 vs 益生元的定義。這集只講原理,實際怎麼吃留到下集(EP8)。科學經 Codex+muse+Grok 三審放軟。已過語者 QA(男女雙向)。試聽,重點聽外包公司比喻好不好懂、有沒有哪個數字太硬。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/gutbasics_pod_ep7_d2.mp3" length="19272452" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/gutbasics_pod_ep7_d2.mp3" length="19272452" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-gutbasics-ep7-d1</guid>
       <pubDate>Tue, 15 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:25:43</itunes:duration>
@@ -111,7 +111,7 @@
       <title>【草稿】EP8（下）你吃的益生菌都變成大便了？（發酵食物 vs 益生菌膠囊）</title>
       <description>腸道菌下集(How/實作)。接 EP7。核心鉤子:健康人吃益生菌膠囊,大多幾天就被排掉——像拿觀光簽證的過客。講殖民化抵抗(原生菌群佔滿生態位)、為何膠囊對健康人效果有限、Stanford Wastyk 2021 Cell RCT(高發酵食物↑多樣性↓發炎)、發酵食物 vs 膠囊、優先級 纖維&gt;發酵食物&gt;膠囊、FMT 的定位。已砍掉 Scott 個人纖維菜單(留給之後的纖維專集)。科學經 Codex+muse+Grok 三審放軟。已過語者 QA。試聽,重點聽觀光客那組比喻好不好笑、有沒有哪句太嗆。</description>
       <itunes:summary>腸道菌下集(How/實作)。接 EP7。核心鉤子:健康人吃益生菌膠囊,大多幾天就被排掉——像拿觀光簽證的過客。講殖民化抵抗(原生菌群佔滿生態位)、為何膠囊對健康人效果有限、Stanford Wastyk 2021 Cell RCT(高發酵食物↑多樣性↓發炎)、發酵食物 vs 膠囊、優先級 纖維&gt;發酵食物&gt;膠囊、FMT 的定位。已砍掉 Scott 個人纖維菜單(留給之後的纖維專集)。科學經 Codex+muse+Grok 三審放軟。已過語者 QA。試聽,重點聽觀光客那組比喻好不好笑、有沒有哪句太嗆。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/gut_pod_ep8_d2.mp3" length="24507380" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/gut_pod_ep8_d2.mp3" length="24507380" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-gut-ep8-d1</guid>
       <pubDate>Tue, 15 Sep 2026 10:30:00 -0700</pubDate>
       <itunes:duration>00:31:50</itunes:duration>
@@ -121,7 +121,7 @@
       <title>【草稿】EP6 肌酸會傷腎嗎？（d3：Onelift→Soliday 正音）</title>
       <description>補充劑第一集。肌酸是什麼、進肌肉變磷酸肌酸怎麼供能、對力量/肌肉/(可能)大腦的證據等級、最重要的「會不會傷腎」迷思(肌酸酐升高≠腎損傷)、Scott 十年自身經歷、每天 3-5 克單水合物執行清單。運動段自然帶到我做的免費 app Soliday(利益揭露,非業配)。已 Codex 審稿放軟、過語者 QA。試聽,重點聽傷腎那段跟 Soliday 置入順不順。</description>
       <itunes:summary>補充劑第一集。肌酸是什麼、進肌肉變磷酸肌酸怎麼供能、對力量/肌肉/(可能)大腦的證據等級、最重要的「會不會傷腎」迷思(肌酸酐升高≠腎損傷)、Scott 十年自身經歷、每天 3-5 克單水合物執行清單。運動段自然帶到我做的免費 app Soliday(利益揭露,非業配)。已 Codex 審稿放軟、過語者 QA。試聽,重點聽傷腎那段跟 Soliday 置入順不順。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/creatine_pod_ep6_d4.mp3" length="22106108" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/creatine_pod_ep6_d4.mp3" length="22106108" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-creatine-ep6-d1</guid>
       <pubDate>Mon, 07 Sep 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:28:57</itunes:duration>
@@ -131,7 +131,7 @@
       <title>【草稿】EP5 抗性澱粉 RS3（d5：行動段砍成兩招·墨西哥黑豆+綠豆湯加甘胺酸）</title>
       <description>糖系列外傳。放涼的澱粉(RS3)餵飽你腸子最餓的遠端結腸、產丁酸。含 Scott 私房吃法:綠豆湯加甘胺酸、壓力鍋備一鍋。已過 Codex+Grok 雙審放軟(拿掉抗癌/精確克數等過強說法)。試聽,重點聽綠豆甘胺酸那段順不順、有沒有哪句怪。</description>
       <itunes:summary>糖系列外傳。放涼的澱粉(RS3)餵飽你腸子最餓的遠端結腸、產丁酸。含 Scott 私房吃法:綠豆湯加甘胺酸、壓力鍋備一鍋。已過 Codex+Grok 雙審放軟(拿掉抗癌/精確克數等過強說法)。試聽,重點聽綠豆甘胺酸那段順不順、有沒有哪句怪。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/rs3_pod_ep5_d5.mp3" length="16371429" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/rs3_pod_ep5_d5.mp3" length="16371429" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-rs3-ep5-d1</guid>
       <pubDate>Mon, 31 Aug 2026 12:00:00 -0700</pubDate>
       <itunes:duration>00:21:30</itunes:duration>
@@ -141,7 +141,7 @@
       <title>【草稿】EP4 血糖治水工程 · 行動篇（d10：多重正音/工頭放假類比/beat11改寫/beat9重生）</title>
       <description>糖系列第四篇，接 EP3。不用戒糖也能逆轉——流速、蓋水庫(重訓)、排水(有氧)、TRE、珍奶七步。運動段有 Soliday 置入(純血糖角度，已拿掉護腎)。</description>
       <itunes:summary>糖系列第四篇，接 EP3。不用戒糖也能逆轉——流速、蓋水庫(重訓)、排水(有氧)、TRE、珍奶七步。運動段有 Soliday 置入(純血糖角度，已拿掉護腎)。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/sugar4_pod_ep4_d10.mp3" length="27569253" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/sugar4_pod_ep4_d10.mp3" length="27569253" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-sugar4-ep4-d1</guid>
       <pubDate>Thu, 27 Aug 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:36:01</itunes:duration>
@@ -151,7 +151,7 @@
       <title>【草稿】EP3 胰島素阻抗 · 能量飛輪（d2 修：長痘發音/beat6 聲音/TOFI）</title>
       <description>糖的科學系列第三篇。主角從糖換成胰島素——儲存模式總開關、正回饋飛輪、內臟脂肪、HOMA-IR、跟阿茲海默的關聯。已過 Codex+Grok 雙審、科學放軟。反向 QA 待補（API 尖峰）。歡迎 feedback。</description>
       <itunes:summary>糖的科學系列第三篇。主角從糖換成胰島素——儲存模式總開關、正回饋飛輪、內臟脂肪、HOMA-IR、跟阿茲海默的關聯。已過 Codex+Grok 雙審、科學放軟。反向 QA 待補（API 尖峰）。歡迎 feedback。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/insulin_pod_ep1_d2.mp3" length="20529189" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/insulin_pod_ep1_d2.mp3" length="20529189" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-insulin-ep3-d1</guid>
       <pubDate>Mon, 17 Aug 2026 09:30:00 -0700</pubDate>
       <itunes:duration>00:26:54</itunes:duration>
@@ -161,7 +161,7 @@
       <title>[DRAFT v3] Cholesterol (EN) — more Q&amp;A, less 'exactly'</title>
       <description>v2: new lower voice for Jaggu (Umbriel), rewritten into real back-and-forth banter (244 turns), Scott's N-of-one now first-person. Same reviewed science. Feedback on voice + whether it finally sounds like two real people talking.</description>
       <itunes:summary>v2: new lower voice for Jaggu (Umbriel), rewritten into real back-and-forth banter (244 turns), Scott's N-of-one now first-person. Same reviewed science. Feedback on voice + whether it finally sounds like two real people talking.</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/cholesterol_en_ep1_v3.mp3" length="30071493" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/cholesterol_en_ep1_v3.mp3" length="30071493" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-cholesterol-en-ep1-v3</guid>
       <pubDate>Fri, 14 Aug 2026 14:31:00 -0700</pubDate>
       <itunes:duration>00:37:29</itunes:duration>
@@ -171,7 +171,7 @@
       <title>【草稿】EP2 你臉上的皺紋（29.8 分）</title>
       <description>試聽版（含「量→涼」發音修正）。糖化反應/AGE/膠原蛋白，已修科學硬傷、過反向 QA。歡迎給我 feedback。</description>
       <itunes:summary>試聽版（含「量→涼」發音修正）。糖化反應/AGE/膠原蛋白，已修科學硬傷、過反向 QA。歡迎給我 feedback。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/wrinkle_pod_ep1_d2.mp3" length="22413141" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/wrinkle_pod_ep1_d2.mp3" length="22413141" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-wrinkle-ep2</guid>
       <pubDate>Mon, 10 Aug 2026 14:26:12 -0700</pubDate>
       <itunes:duration>00:29:49</itunes:duration>
@@ -181,7 +181,7 @@
       <title>【草稿】EP16 中風：血管不是突然破的，是被血壓敲了幾十年</title>
       <description>把中風從頭講清楚。大腦是一座不存糧的城市，全靠水管即時送水：大血管塞住每分鐘死約190萬個神經細胞、每拖一小時老3.6歲。水管出事只有兩種——塞住(缺血性，全球65%、台灣74%)或破掉(腦出血+蜘蛛膜下腔，較致命、一個月約四成死，華人腦出血比白人多)。塞住三條路:大血管斑塊、心臟來的血塊(心房顫動)、深部小血管封死(台灣最多38%，上游高血壓)。小中風是最後警告:90天內約10.5%真中風、一半在頭兩天，當天處理可從10.3%降到2.1%。為什麼會破:腦血管壁薄+穿通動脈直角接主幹，長年高血壓把同一批小血管一邊磨到封(小洞梗塞)一邊磨到脆(腦出血)。動脈瘤:成人約3%有、多數不破、年破&lt;1%、大小關係大，雷擊式頭痛直接叫救護車。共同上游是血壓:收縮壓每高20中風死亡率超過兩倍、從115起無門檻，高血壓單項占近一半，降10少27%，代鹽少14%，722居家量法。心房顫動:風險約5倍、抗凝血藥少64%遠勝阿斯匹靈。膽固醇:低LDL對塞住好(少16%)、對破掉有一點代價，總帳是賺，對策是管血壓。阿斯匹靈健康人不划算、菸酒傷、運動少四成。發作:微笑舉手說你好打119，不開車不餵藥不放血不等看;溶栓3小時內最好、取栓到24小時。檢查:居家血壓/血脂/血糖/心律必做，頸動脈超音波看斑塊、動脈瘤只篩家族史或多囊腎。作者以自身(雙側頸動脈斑塊、LDL~30、居家血壓)貫穿。改編自粉專長文，43篇文獻。一般衛教資訊，非醫療建議。</description>
       <itunes:summary>把中風從頭講清楚。大腦是一座不存糧的城市，全靠水管即時送水：大血管塞住每分鐘死約190萬個神經細胞、每拖一小時老3.6歲。水管出事只有兩種——塞住(缺血性，全球65%、台灣74%)或破掉(腦出血+蜘蛛膜下腔，較致命、一個月約四成死，華人腦出血比白人多)。塞住三條路:大血管斑塊、心臟來的血塊(心房顫動)、深部小血管封死(台灣最多38%，上游高血壓)。小中風是最後警告:90天內約10.5%真中風、一半在頭兩天，當天處理可從10.3%降到2.1%。為什麼會破:腦血管壁薄+穿通動脈直角接主幹，長年高血壓把同一批小血管一邊磨到封(小洞梗塞)一邊磨到脆(腦出血)。動脈瘤:成人約3%有、多數不破、年破&lt;1%、大小關係大，雷擊式頭痛直接叫救護車。共同上游是血壓:收縮壓每高20中風死亡率超過兩倍、從115起無門檻，高血壓單項占近一半，降10少27%，代鹽少14%，722居家量法。心房顫動:風險約5倍、抗凝血藥少64%遠勝阿斯匹靈。膽固醇:低LDL對塞住好(少16%)、對破掉有一點代價，總帳是賺，對策是管血壓。阿斯匹靈健康人不划算、菸酒傷、運動少四成。發作:微笑舉手說你好打119，不開車不餵藥不放血不等看;溶栓3小時內最好、取栓到24小時。檢查:居家血壓/血脂/血糖/心律必做，頸動脈超音波看斑塊、動脈瘤只篩家族史或多囊腎。作者以自身(雙側頸動脈斑塊、LDL~30、居家血壓)貫穿。改編自粉專長文，43篇文獻。一般衛教資訊，非醫療建議。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/stroke_pod_ep16_d1.mp3" length="12589940" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/stroke_pod_ep16_d1.mp3" length="12589940" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-stroke-ep16-d1</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:16:39</itunes:duration>
@@ -191,7 +191,7 @@
       <title>【草稿】EP17 酒精：臉紅不是血液循環好，是毒卡在半路</title>
       <description>酒精專題。從一杯酒下肚講起：肝臟兩站產線(ADH→乙醛→ALDH2→醋酸)，中間的乙醛是第一級致癌物；台灣近半人 rs671/ALDH2*2 第二站壞、全球比例最高，臉紅就是乙醛堆積的警報。乙醛打斷 DNA(2018 Nature 小鼠)；臉紅照喝食道癌勝算比21、菸酒加乘近190倍；練酒量練掉的是警報不是毒。不臉紅也有帳(百萬女性研究每天一單位乳癌+12%)。小酌護心是假象(病人戒酒者效應、中國50萬孟德爾隨機化U形消失)；紅酒白藜蘆醇劑量差幾百倍。睡眠(上半夜換下半夜)、大腦海馬迴、心房顫動、啤酒肚、痛風(啤酒+49%)、練完喝酒肌肉合成-24%。解酒藥無效。能喝多少:臉紅者不喝、不臉紅者每週&lt;10單位、本來不喝別為健康開喝。改編自粉專長文(42篇文獻)。試聽重點:節奏會不會太密、數字清不清楚。</description>
       <itunes:summary>酒精專題。從一杯酒下肚講起：肝臟兩站產線(ADH→乙醛→ALDH2→醋酸)，中間的乙醛是第一級致癌物；台灣近半人 rs671/ALDH2*2 第二站壞、全球比例最高，臉紅就是乙醛堆積的警報。乙醛打斷 DNA(2018 Nature 小鼠)；臉紅照喝食道癌勝算比21、菸酒加乘近190倍；練酒量練掉的是警報不是毒。不臉紅也有帳(百萬女性研究每天一單位乳癌+12%)。小酌護心是假象(病人戒酒者效應、中國50萬孟德爾隨機化U形消失)；紅酒白藜蘆醇劑量差幾百倍。睡眠(上半夜換下半夜)、大腦海馬迴、心房顫動、啤酒肚、痛風(啤酒+49%)、練完喝酒肌肉合成-24%。解酒藥無效。能喝多少:臉紅者不喝、不臉紅者每週&lt;10單位、本來不喝別為健康開喝。改編自粉專長文(42篇文獻)。試聽重點:節奏會不會太密、數字清不清楚。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/alcohol_pod_ep17_d1.mp3" length="12640652" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/alcohol_pod_ep17_d1.mp3" length="12640652" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-alcohol-ep17-d1</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:16:46</itunes:duration>
@@ -201,7 +201,7 @@
       <title>【草稿】EP18 蛋白質（上）身體能存糖、能存油，就是存不了它</title>
       <description>蛋白質四部曲第一部。從「兔肉飢餓」講起:只吃無脂肪的瘦肉越吃越虛弱,因為身體能存糖存油、就是存不了蛋白質,多的只能當場處理掉、速度有上限。建材不是燃料(20胺基酸9必需、每天拆建300g&gt;吃進來)。一塊肉的旅程(胃酸→胰臟剪刀沒開鋒/急性胰臟炎、乳清快vs酪蛋白慢、煮熟91%生51%)。腸肝先拿走一半(20g只55%進血、進血只1/5進肌肉)。高蛋白餐三件事:胰島素+升糖素一起升(狗實驗3vs35、肝臟-α細胞軸)、沒有倉庫→氨→尿素→腎排、腎過濾率升。氮的帳本(正氮/負氮平衡、葡萄糖丙胺酸循環、空腹22h六成糖質新生)。回收系統(蛋白酶體/泛素2004諾貝爾+自噬/PINK1 Parkin帕金森)。斷食讓肌肉變好嗎(只調拆沒調蓋、要練)。腎加班(過濾率+30%、2g不比1g高)。最耗能也最飽(TEF 20-30%、GLP-1)。蛋白質槓桿(吃不夠一直吃、FGF21、15%→10%多吃12%)。改編自粉專長文。試聽重點:機制會不會太密、數字清不清楚。</description>
       <itunes:summary>蛋白質四部曲第一部。從「兔肉飢餓」講起:只吃無脂肪的瘦肉越吃越虛弱,因為身體能存糖存油、就是存不了蛋白質,多的只能當場處理掉、速度有上限。建材不是燃料(20胺基酸9必需、每天拆建300g&gt;吃進來)。一塊肉的旅程(胃酸→胰臟剪刀沒開鋒/急性胰臟炎、乳清快vs酪蛋白慢、煮熟91%生51%)。腸肝先拿走一半(20g只55%進血、進血只1/5進肌肉)。高蛋白餐三件事:胰島素+升糖素一起升(狗實驗3vs35、肝臟-α細胞軸)、沒有倉庫→氨→尿素→腎排、腎過濾率升。氮的帳本(正氮/負氮平衡、葡萄糖丙胺酸循環、空腹22h六成糖質新生)。回收系統(蛋白酶體/泛素2004諾貝爾+自噬/PINK1 Parkin帕金森)。斷食讓肌肉變好嗎(只調拆沒調蓋、要練)。腎加班(過濾率+30%、2g不比1g高)。最耗能也最飽(TEF 20-30%、GLP-1)。蛋白質槓桿(吃不夠一直吃、FGF21、15%→10%多吃12%)。改編自粉專長文。試聽重點:機制會不會太密、數字清不清楚。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/protein1_pod_ep18_d1.mp3" length="10891700" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/protein1_pod_ep18_d1.mp3" length="10891700" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-protein1-ep18-d1</guid>
       <pubDate>Sun, 13 Dec 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:14:22</itunes:duration>
@@ -211,7 +211,7 @@
       <title>【草稿】EP19 蛋白質（肌肉）建材是吃進來的，施工命令是練出來的</title>
       <description>蛋白質四部曲第二部。長輩躺床十天掉近1kg肌肉(年輕人躺28天才0.4kg)。肌肉每天拆又蓋、大小看差額;臥床掉肌肉是「蓋得少」不是拆得兇。總工頭mTORC1在溶小體表面,要三訊號:建材(白胺酸/Sestrin2)、有錢(胰島素)、施工命令(機械張力);開工踩油門S6K1放煞車4E-BP1;工班=核糖體數量。三訊號缺一不可:只練不吃淨平衡還負、只吃不練(2018 92長輩0.8vs1.3半年無差只少脂肪)、例外熱量過剩。白胺酸是開關不是全部(哨子吹了磚頭不夠;BCAA缺6種天花板+30%)。一餐只能30g是誤會(2023荷蘭100&gt;25持續12h、多吃85%拿去蓋)。肌肉吃飽了(休息48g乳清3倍後回原點)。練完餓一整天(24h反應兩倍;力竭兩組有→施工命令要送到快肌);要練到力竭嗎:不用,夠重少下少組常練。時間窗/睡覺長肌肉迷思。合成阻抗(年輕0.24長輩0.4)。肌肉記憶(表觀遺傳)。改編自粉專長文。試聽重點:機制密不密、長度。</description>
       <itunes:summary>蛋白質四部曲第二部。長輩躺床十天掉近1kg肌肉(年輕人躺28天才0.4kg)。肌肉每天拆又蓋、大小看差額;臥床掉肌肉是「蓋得少」不是拆得兇。總工頭mTORC1在溶小體表面,要三訊號:建材(白胺酸/Sestrin2)、有錢(胰島素)、施工命令(機械張力);開工踩油門S6K1放煞車4E-BP1;工班=核糖體數量。三訊號缺一不可:只練不吃淨平衡還負、只吃不練(2018 92長輩0.8vs1.3半年無差只少脂肪)、例外熱量過剩。白胺酸是開關不是全部(哨子吹了磚頭不夠;BCAA缺6種天花板+30%)。一餐只能30g是誤會(2023荷蘭100&gt;25持續12h、多吃85%拿去蓋)。肌肉吃飽了(休息48g乳清3倍後回原點)。練完餓一整天(24h反應兩倍;力竭兩組有→施工命令要送到快肌);要練到力竭嗎:不用,夠重少下少組常練。時間窗/睡覺長肌肉迷思。合成阻抗(年輕0.24長輩0.4)。肌肉記憶(表觀遺傳)。改編自粉專長文。試聽重點:機制密不密、長度。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/protein2_pod_ep19_d1.mp3" length="11239100" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/protein2_pod_ep19_d1.mp3" length="11239100" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-protein2-ep19-d1</guid>
       <pubDate>Sun, 20 Dec 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:14:49</itunes:duration>
@@ -221,10 +221,20 @@
       <title>【草稿】EP20 蛋白質（量）吃不夠與吃太多</title>
       <description>蛋白質系列最後一集,把「吃多少」跟「會不會吃太多」併成一集講完。上半:0.8 g/kg 是「不會缺」的及格線、不是目標(氮平衡2003中位0.65、安全邊際0.83,但會低估;IAAO重算年輕人0.93建議1.2、長輩更高);台灣第八版已訂每公斤1.1、71歲以上1.2;健身1.6趨平、減脂要更多、長輩合成阻抗1.2起跳(吃&lt;0.7行動受限1.86倍、肌少症死亡risk);品質看DIAAS(牛奶141乳清133大豆98豌豆73);吃素一天多樣化1.6g一樣練出肌肉;補充品(乳清好、膠原蛋白不升肌肉、肌酸值得);一份豆魚蛋肉7g、別漏早餐。下半:吃太多會傷腎短命嗎?Levine 2014「肉如香菸」其實證據很弱(單日飲食回憶、低蛋白組小、作者利益、66歲以上結果反轉);機制張力(IGF-1/mTOR調低延壽但停止生長);動物vs植物死亡率(植物保護、加工肉IARC一級致癌每日+50g大腸癌+18%);TMAO悖論(魚最高卻健康、因果倒置);腎(健康人28RCT 1.8g無差、腎病者才要限、肌酐會被肌肉量高估要配Cystatin C);骨頭(酸灰假說已倒、淨平衡不變)、痛風(肉海鮮才升、總蛋白無關);天花板~2–2.5g正常吃難碰到。改編自粉專長文。</description>
       <itunes:summary>蛋白質系列最後一集,把「吃多少」跟「會不會吃太多」併成一集講完。上半:0.8 g/kg 是「不會缺」的及格線、不是目標(氮平衡2003中位0.65、安全邊際0.83,但會低估;IAAO重算年輕人0.93建議1.2、長輩更高);台灣第八版已訂每公斤1.1、71歲以上1.2;健身1.6趨平、減脂要更多、長輩合成阻抗1.2起跳(吃&lt;0.7行動受限1.86倍、肌少症死亡risk);品質看DIAAS(牛奶141乳清133大豆98豌豆73);吃素一天多樣化1.6g一樣練出肌肉;補充品(乳清好、膠原蛋白不升肌肉、肌酸值得);一份豆魚蛋肉7g、別漏早餐。下半:吃太多會傷腎短命嗎?Levine 2014「肉如香菸」其實證據很弱(單日飲食回憶、低蛋白組小、作者利益、66歲以上結果反轉);機制張力(IGF-1/mTOR調低延壽但停止生長);動物vs植物死亡率(植物保護、加工肉IARC一級致癌每日+50g大腸癌+18%);TMAO悖論(魚最高卻健康、因果倒置);腎(健康人28RCT 1.8g無差、腎病者才要限、肌酐會被肌肉量高估要配Cystatin C);骨頭(酸灰假說已倒、淨平衡不變)、痛風(肉海鮮才升、總蛋白無關);天花板~2–2.5g正常吃難碰到。改編自粉專長文。</itunes:summary>
-      <enclosure url="https://schenfb.github.io/onelift-site/drafts-9x2kf7q/episodes/protein34_pod_ep20_d1.mp3" length="13769612" type="audio/mpeg"/>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/protein34_pod_ep20_d1.mp3" length="13769612" type="audio/mpeg"/>
       <guid isPermaLink="false">draft-protein34-ep20-d1</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 -0800</pubDate>
       <itunes:duration>00:18:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【草稿】EP21 甘胺酸：甜得像糖、睡前一匙的長壽補充劑</title>
+      <description>改編自粉專長文〈最被低估的便宜長壽補充劑：甘氨酸〉(附11篇文獻)。甘胺酸是身體裡含量最多的氨基酸(膠原蛋白每三個殘基就有一個是它)、也最小、天生是甜的(蔗糖6–7成甜,一匙倒嘴像白砂糖)。多數人每天有2–10g缺口(合成3g+飲食3–5g vs需求10–15g),現代人吃肌肉不吃膠原更嚴重。核心機制:高蛋白帶進甲硫胺酸,甲基端(擾亂甲基化+同半胱胺酸傷血管)與含硫端(ROS氧化)兩路加速老化;甘胺酸透過GNMT吸走多餘甲基在源頭減壓,又是谷胱甘肽的原料(GlyNAC方案:甘胺酸+NAC缺一不可,老年人16週9個老化指標改善7個)。它不踩mTOR油門、反而走AMPK/自噬剎車,像在模擬限制甲硫胺酸(但誠實講:不等價,ITP小鼠延壽4–6%遠小於真正限制的30–40%)。睡眠:睡前3g,靠降核心體溫+神經抑制兩路;作者自身早6g配NAC、睡前9g,Eight Sleep跳到90+。還有膠原修復(npj Aging生物年齡-1.4歲)。為什麼沒人講:太便宜(一公斤出廠2–4美金)、沒專利沒利潤沒行銷、好處散在太多領域。安全性高,唯一注意高劑量微降血壓。非醫療建議。</description>
+      <itunes:summary>改編自粉專長文〈最被低估的便宜長壽補充劑：甘氨酸〉(附11篇文獻)。甘胺酸是身體裡含量最多的氨基酸(膠原蛋白每三個殘基就有一個是它)、也最小、天生是甜的(蔗糖6–7成甜,一匙倒嘴像白砂糖)。多數人每天有2–10g缺口(合成3g+飲食3–5g vs需求10–15g),現代人吃肌肉不吃膠原更嚴重。核心機制:高蛋白帶進甲硫胺酸,甲基端(擾亂甲基化+同半胱胺酸傷血管)與含硫端(ROS氧化)兩路加速老化;甘胺酸透過GNMT吸走多餘甲基在源頭減壓,又是谷胱甘肽的原料(GlyNAC方案:甘胺酸+NAC缺一不可,老年人16週9個老化指標改善7個)。它不踩mTOR油門、反而走AMPK/自噬剎車,像在模擬限制甲硫胺酸(但誠實講:不等價,ITP小鼠延壽4–6%遠小於真正限制的30–40%)。睡眠:睡前3g,靠降核心體溫+神經抑制兩路;作者自身早6g配NAC、睡前9g,Eight Sleep跳到90+。還有膠原修復(npj Aging生物年齡-1.4歲)。為什麼沒人講:太便宜(一公斤出廠2–4美金)、沒專利沒利潤沒行銷、好處散在太多領域。安全性高,唯一注意高劑量微降血壓。非醫療建議。</itunes:summary>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/glycine_pod_ep21_d1.mp3" length="11622692" type="audio/mpeg"/>
+      <guid isPermaLink="false">draft-glycine-ep21-d1</guid>
+      <pubDate>Sun, 03 Jan 2027 12:00:00 -0800</pubDate>
+      <itunes:duration>00:15:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
