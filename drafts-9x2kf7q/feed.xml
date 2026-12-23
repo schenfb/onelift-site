@@ -6,7 +6,7 @@
     <title>抗老工程學（草稿試聽）</title>
     <link>https://onelift.org/drafts-9x2kf7q/</link>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 03 Jan 2027 12:00:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 10 Jan 2027 12:00:00 -0800</lastBuildDate>
     <copyright>© 2026 抗老工程學</copyright>
     <description>私人草稿——上架前先在這裡試聽，確認 OK 再搬到正式節目。</description>
     <itunes:subtitle>上架前的私人試聽</itunes:subtitle>
@@ -235,6 +235,16 @@
       <guid isPermaLink="false">draft-glycine-ep21-d1</guid>
       <pubDate>Sun, 03 Jan 2027 12:00:00 -0800</pubDate>
       <itunes:duration>00:15:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【草稿】EP22 A 酸：外用抗老的天花板，藥局一條一百多塊</title>
+      <description>改編自粉專長文〈A 酸與皮膚保養：tretinoin 怎麼逆轉膠原蛋白流失〉(附12篇文獻)。大約從二十五歲起，真皮層每年淨流失約1%膠原蛋白，是會複利的流失——十年少一成、二十年少兩成，皮膚從裡面塌，先細紋再輪廓鬆。A 酸(tretinoin)是被研究超過五十年的外用抗老天花板，在台灣藥局一條一百多塊台幣就買得到。機制:它不是去角質、不是保濕，而是直接下指令要纖維母細胞重新長膠原蛋白、同時擋住分解膠原的酵素(MMP)，把流失的方向反過來。怎麼買:愛潔膚0.1%、愛膚露0.05%是常見款，新手從低濃度起;怎麼起步:避開爆皮期用「三明治法」(乳液→A酸→乳液)、一週兩三次慢慢加、綠豆大小一粒全臉、只在晚上擦、白天一定防曬。沒藥局管道可走RedBox Rx等線上問診。硬禁忌:孕婦、備孕、哺乳絕對不能用(致畸)。非醫療建議，用藥請遵醫囑。</description>
+      <itunes:summary>改編自粉專長文〈A 酸與皮膚保養：tretinoin 怎麼逆轉膠原蛋白流失〉(附12篇文獻)。大約從二十五歲起，真皮層每年淨流失約1%膠原蛋白，是會複利的流失——十年少一成、二十年少兩成，皮膚從裡面塌，先細紋再輪廓鬆。A 酸(tretinoin)是被研究超過五十年的外用抗老天花板，在台灣藥局一條一百多塊台幣就買得到。機制:它不是去角質、不是保濕，而是直接下指令要纖維母細胞重新長膠原蛋白、同時擋住分解膠原的酵素(MMP)，把流失的方向反過來。怎麼買:愛潔膚0.1%、愛膚露0.05%是常見款，新手從低濃度起;怎麼起步:避開爆皮期用「三明治法」(乳液→A酸→乳液)、一週兩三次慢慢加、綠豆大小一粒全臉、只在晚上擦、白天一定防曬。沒藥局管道可走RedBox Rx等線上問診。硬禁忌:孕婦、備孕、哺乳絕對不能用(致畸)。非醫療建議，用藥請遵醫囑。</itunes:summary>
+      <enclosure url="https://onelift.org/drafts-9x2kf7q/episodes/tretinoin_pod_ep22_d1.mp3" length="9993236" type="audio/mpeg"/>
+      <guid isPermaLink="false">draft-tretinoin-ep22-d1</guid>
+      <pubDate>Sun, 10 Jan 2027 12:00:00 -0800</pubDate>
+      <itunes:duration>00:13:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
